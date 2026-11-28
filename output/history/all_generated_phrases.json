@@ -2064,7 +2064,28 @@
       "transliteration": "Hāthihi akhbār rā'i'ah!",
       "category": "Joy",
       "generated_at": "2026-11-28T17:03:27.390322"
+    },
+    {
+      "english": "Be brave, you can do it.",
+      "arabic": "كن شجاعًا، يمكنك فعلها.",
+      "transliteration": "Kun shujā'an, yumkinuka fi'luhā.",
+      "category": "Courage",
+      "generated_at": "2026-11-28T21:52:09.207639"
+    },
+    {
+      "english": "Don't be afraid, just try.",
+      "arabic": "لا تخف، فقط جرب.",
+      "transliteration": "Lā takhaf, faqat jarrib.",
+      "category": "Courage",
+      "generated_at": "2026-11-28T21:52:09.207653"
+    },
+    {
+      "english": "It takes courage to start.",
+      "arabic": "يتطلب الأمر شجاعة للبدء.",
+      "transliteration": "Yataṭallabu al-amru shajā'atan lil-bad'.",
+      "category": "Courage",
+      "generated_at": "2026-11-28T21:52:09.207654"
     }
   ],
-  "last_updated": "2026-11-28T17:03:27.390323"
+  "last_updated": "2026-11-28T21:52:09.207655"
 }
