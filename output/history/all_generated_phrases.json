@@ -2127,7 +2127,28 @@
       "transliteration": "Kullu shay'in sayakunu 'ala ma yuram.",
       "category": "Inner Peace",
       "generated_at": "2026-11-29T17:02:28.974205"
+    },
+    {
+      "english": "Where does it hurt?",
+      "arabic": "أين الألم؟",
+      "transliteration": "Ayna al-alam?",
+      "category": "Body Parts",
+      "generated_at": "2026-11-29T21:55:15.895141"
+    },
+    {
+      "english": "My head is pounding.",
+      "arabic": "رأسي يؤلمني بشدة.",
+      "transliteration": "Ra'si yu'limuni bi-shiddah.",
+      "category": "Body Parts",
+      "generated_at": "2026-11-29T21:55:15.895151"
+    },
+    {
+      "english": "I have a sore throat.",
+      "arabic": "حلقي يؤلمني.",
+      "transliteration": "Hali yu'limuni.",
+      "category": "Body Parts",
+      "generated_at": "2026-11-29T21:55:15.895153"
     }
   ],
-  "last_updated": "2026-11-29T17:02:28.974207"
+  "last_updated": "2026-11-29T21:55:15.895155"
 }
