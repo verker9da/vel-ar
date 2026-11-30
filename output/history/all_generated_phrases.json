@@ -2169,7 +2169,28 @@
       "transliteration": "Akhi mudhik jiddan.",
       "category": "Family",
       "generated_at": "2026-11-30T02:12:36.784064"
+    },
+    {
+      "english": "How are you feeling today?",
+      "arabic": "كيف حالك اليوم؟",
+      "transliteration": "Kayfa haluka al-yawm?",
+      "category": "Health",
+      "generated_at": "2026-11-30T21:35:09.269529"
+    },
+    {
+      "english": "I feel a bit tired.",
+      "arabic": "أشعر ببعض التعب.",
+      "transliteration": "Ash'uru biba'd at-ta'ab.",
+      "category": "Health",
+      "generated_at": "2026-11-30T21:35:09.269542"
+    },
+    {
+      "english": "I hope you feel better soon.",
+      "arabic": "أتمنى لك الشفاء العاجل.",
+      "transliteration": "Atamanna laka ash-shifaa' al-'aajil.",
+      "category": "Health",
+      "generated_at": "2026-11-30T21:35:09.269543"
     }
   ],
-  "last_updated": "2026-11-30T02:12:36.784066"
+  "last_updated": "2026-11-30T21:35:09.269545"
 }
