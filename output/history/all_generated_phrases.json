@@ -2148,7 +2148,28 @@
       "transliteration": "Hali yu'limuni.",
       "category": "Body Parts",
       "generated_at": "2026-11-29T21:55:15.895153"
+    },
+    {
+      "english": "My father is a kind man.",
+      "arabic": "أبي رجل طيب.",
+      "transliteration": "Abi rajul tayyib.",
+      "category": "Family",
+      "generated_at": "2026-11-30T02:12:36.784049"
+    },
+    {
+      "english": "My mother makes delicious food.",
+      "arabic": "أمي تطبخ طعامًا لذيذًا.",
+      "transliteration": "Ummi tatbukh ta'aman ladheedhan.",
+      "category": "Family",
+      "generated_at": "2026-11-30T02:12:36.784060"
+    },
+    {
+      "english": "My brother is very funny.",
+      "arabic": "أخي مضحك جدًا.",
+      "transliteration": "Akhi mudhik jiddan.",
+      "category": "Family",
+      "generated_at": "2026-11-30T02:12:36.784064"
     }
   ],
-  "last_updated": "2026-11-29T21:55:15.895155"
+  "last_updated": "2026-11-30T02:12:36.784066"
 }
