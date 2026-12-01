@@ -2211,7 +2211,28 @@
       "transliteration": "Hadha ladheedh jiddan! Ma ismuhu?",
       "category": "Culture",
       "generated_at": "2026-12-01T04:55:55.654330"
+    },
+    {
+      "english": "Hello! Nice to meet you.",
+      "arabic": "مرحباً! تشرفت بمعرفتك.",
+      "transliteration": "Marhaban! Tasharraftu bi-ma'rifatik.",
+      "category": "Introductions",
+      "generated_at": "2026-12-01T09:35:30.751979"
+    },
+    {
+      "english": "Welcome! How can I help?",
+      "arabic": "أهلاً وسهلاً! كيف أساعدك؟",
+      "transliteration": "Ahlan wa sahlan! Kayfa usa'iduk?",
+      "category": "Introductions",
+      "generated_at": "2026-12-01T09:35:30.751990"
+    },
+    {
+      "english": "Good morning to you.",
+      "arabic": "صباح الخير لك.",
+      "transliteration": "Sabah al-khair lak.",
+      "category": "Introductions",
+      "generated_at": "2026-12-01T09:35:30.751992"
     }
   ],
-  "last_updated": "2026-12-01T04:55:55.654332"
+  "last_updated": "2026-12-01T09:35:30.751994"
 }
