@@ -2190,7 +2190,28 @@
       "transliteration": "Atamanna laka ash-shifaa' al-'aajil.",
       "category": "Health",
       "generated_at": "2026-11-30T21:35:09.269543"
+    },
+    {
+      "english": "Welcome! Make yourself at home.",
+      "arabic": "أهلاً وسهلاً، تفضل بالجلوس.",
+      "transliteration": "Ahlan wa sahlan, tafaddal bil-juloos.",
+      "category": "Culture",
+      "generated_at": "2026-12-01T04:55:55.654314"
+    },
+    {
+      "english": "Thank you for your hospitality.",
+      "arabic": "شكراً جزيلاً على كرم الضيافة.",
+      "transliteration": "Shukran jazeelan 'ala karam al-dhyaafa.",
+      "category": "Culture",
+      "generated_at": "2026-12-01T04:55:55.654329"
+    },
+    {
+      "english": "This is delicious! What is it?",
+      "arabic": "هذا لذيذ جداً! ما اسمه؟",
+      "transliteration": "Hadha ladheedh jiddan! Ma ismuhu?",
+      "category": "Culture",
+      "generated_at": "2026-12-01T04:55:55.654330"
     }
   ],
-  "last_updated": "2026-11-30T21:35:09.269545"
+  "last_updated": "2026-12-01T04:55:55.654332"
 }
