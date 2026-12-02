@@ -2232,7 +2232,28 @@
       "transliteration": "Sabah al-khair lak.",
       "category": "Introductions",
       "generated_at": "2026-12-01T09:35:30.751992"
+    },
+    {
+      "english": "Can you connect to the Wi-Fi?",
+      "arabic": "هل يمكنك الاتصال بالواي فاي؟",
+      "transliteration": "Hal yumkinuka al-ittisal bil-Wi-Fi?",
+      "category": "Technology",
+      "generated_at": "2026-12-02T05:59:52.374098"
+    },
+    {
+      "english": "My phone is not charging.",
+      "arabic": "هاتفي لا يشحن.",
+      "transliteration": "Hativi la yashhan.",
+      "category": "Technology",
+      "generated_at": "2026-12-02T05:59:52.374110"
+    },
+    {
+      "english": "I need to download this app.",
+      "arabic": "أحتاج لتنزيل هذا التطبيق.",
+      "transliteration": "Ahtaju li-tanzil hadha al-tatbiq.",
+      "category": "Technology",
+      "generated_at": "2026-12-02T05:59:52.374113"
     }
   ],
-  "last_updated": "2026-12-01T09:35:30.751994"
+  "last_updated": "2026-12-02T05:59:52.374115"
 }
