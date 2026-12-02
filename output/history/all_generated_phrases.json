@@ -2253,7 +2253,28 @@
       "transliteration": "Ahtaju li-tanzil hadha al-tatbiq.",
       "category": "Technology",
       "generated_at": "2026-12-02T05:59:52.374113"
+    },
+    {
+      "english": "Turn left at the next street.",
+      "arabic": "انعطف يساراً عند الشارع التالي.",
+      "transliteration": "In'atif yasaaran 'ind al-shaari' al-taali.",
+      "category": "Directions",
+      "generated_at": "2026-12-02T12:37:53.452027"
+    },
+    {
+      "english": "Go straight ahead, please.",
+      "arabic": "امضِ قدماً إلى الأمام، من فضلك.",
+      "transliteration": "Imḍi quduman ila al-amaam, min faḍlik.",
+      "category": "Directions",
+      "generated_at": "2026-12-02T12:37:53.452039"
+    },
+    {
+      "english": "It's on your right side.",
+      "arabic": "إنه على يمينك.",
+      "transliteration": "Innahu 'ala yameenik.",
+      "category": "Directions",
+      "generated_at": "2026-12-02T12:37:53.452041"
     }
   ],
-  "last_updated": "2026-12-02T05:59:52.374115"
+  "last_updated": "2026-12-02T12:37:53.452043"
 }
