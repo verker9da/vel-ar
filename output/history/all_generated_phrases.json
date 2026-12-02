@@ -2274,7 +2274,28 @@
       "transliteration": "Innahu 'ala yameenik.",
       "category": "Directions",
       "generated_at": "2026-12-02T12:37:53.452041"
+    },
+    {
+      "english": "She is my best friend, always there.",
+      "arabic": "هي صديقتي المقربة، دائمًا بجانبي.",
+      "transliteration": "Hiya sadeeqati al-muqaraba, daa'iman bijanibi.",
+      "category": "Relationships",
+      "generated_at": "2026-12-02T16:25:36.950235"
+    },
+    {
+      "english": "He is my brother, we grew up together.",
+      "arabic": "هو أخي، كبرنا معًا.",
+      "transliteration": "Huwa akhi, kabeerna ma'an.",
+      "category": "Relationships",
+      "generated_at": "2026-12-02T16:25:36.950248"
+    },
+    {
+      "english": "They are my parents, I love them dearly.",
+      "arabic": "هما والداي، أحبهما كثيرًا.",
+      "transliteration": "Humaa walidayya, uhibbuhuma katheeran.",
+      "category": "Relationships",
+      "generated_at": "2026-12-02T16:25:36.950249"
     }
   ],
-  "last_updated": "2026-12-02T12:37:53.452043"
+  "last_updated": "2026-12-02T16:25:36.950250"
 }
