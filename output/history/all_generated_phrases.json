@@ -2295,7 +2295,28 @@
       "transliteration": "Humaa walidayya, uhibbuhuma katheeran.",
       "category": "Relationships",
       "generated_at": "2026-12-02T16:25:36.950249"
+    },
+    {
+      "english": "Hello, nice to meet you.",
+      "arabic": "مرحباً، تشرفت بلقائك.",
+      "transliteration": "marhaban, tasharraftu biliqa'ik",
+      "category": "Friendship",
+      "generated_at": "2026-12-03T10:31:08.677261"
+    },
+    {
+      "english": "Thank you very much.",
+      "arabic": "شكراً جزيلاً.",
+      "transliteration": "shukran jazilan",
+      "category": "Friendship",
+      "generated_at": "2026-12-03T10:31:08.677276"
+    },
+    {
+      "english": "Good morning, have a great day.",
+      "arabic": "صباح الخير، أتمنى لك يوماً رائعاً.",
+      "transliteration": "sabah al-khayr, atamanna laka yawman ra'i'an",
+      "category": "Friendship",
+      "generated_at": "2026-12-03T10:31:08.677277"
     }
   ],
-  "last_updated": "2026-12-02T16:25:36.950250"
+  "last_updated": "2026-12-03T10:31:08.677279"
 }
