@@ -2379,7 +2379,28 @@
       "transliteration": "Thumma, aghsil asnaani.",
       "category": "Daily Routine",
       "generated_at": "2026-12-04T17:19:45.772011"
+    },
+    {
+      "english": "I can do this, I am sure.",
+      "arabic": "أستطيع فعل هذا، أنا واثق.",
+      "transliteration": "Astaṭīʿu fiʿla hādhā, anā wāthiq.",
+      "category": "Confidence",
+      "generated_at": "2026-12-04T22:10:10.816701"
+    },
+    {
+      "english": "Don't worry, it's okay.",
+      "arabic": "لا تقلق، كل شيء على ما يرام.",
+      "transliteration": "Lā taqlaq, kullu shayʾin ʿalā mā yurām.",
+      "category": "Confidence",
+      "generated_at": "2026-12-04T22:10:10.816713"
+    },
+    {
+      "english": "I'm learning, and improving.",
+      "arabic": "أنا أتعلم، وأتحسن.",
+      "transliteration": "Anā ataʿallamu, wa atahassanu.",
+      "category": "Confidence",
+      "generated_at": "2026-12-04T22:10:10.816714"
     }
   ],
-  "last_updated": "2026-12-04T17:19:45.772013"
+  "last_updated": "2026-12-04T22:10:10.816716"
 }
