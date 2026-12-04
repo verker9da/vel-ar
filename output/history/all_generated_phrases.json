@@ -2358,7 +2358,28 @@
       "transliteration": "anta aqwa mimma ta'taqid",
       "category": "Family Terms",
       "generated_at": "2026-12-03T20:44:51.919892"
+    },
+    {
+      "english": "I wake up early every morning.",
+      "arabic": "أستيقظ مبكرًا كل صباح.",
+      "transliteration": "Asteeqithu mubakkiran kull sabah.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-04T17:19:45.771996"
+    },
+    {
+      "english": "First, I drink some water.",
+      "arabic": "أولاً، أشرب بعض الماء.",
+      "transliteration": "Awwalan, ashrabu ba'd al-maa'.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-04T17:19:45.772009"
+    },
+    {
+      "english": "Then, I brush my teeth.",
+      "arabic": "ثم، أغسل أسناني.",
+      "transliteration": "Thumma, aghsil asnaani.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-04T17:19:45.772011"
     }
   ],
-  "last_updated": "2026-12-03T20:44:51.919894"
+  "last_updated": "2026-12-04T17:19:45.772013"
 }
