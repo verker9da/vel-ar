@@ -2400,7 +2400,28 @@
       "transliteration": "Anā ataʿallamu, wa atahassanu.",
       "category": "Confidence",
       "generated_at": "2026-12-04T22:10:10.816714"
+    },
+    {
+      "english": "Everything will be fine, don't worry.",
+      "arabic": "كل شيء سيكون على ما يرام، لا تقلق.",
+      "transliteration": "Kull shay' sayakūnu 'alā mā yurām, lā taqlaq.",
+      "category": "Hope",
+      "generated_at": "2026-12-05T02:39:55.844168"
+    },
+    {
+      "english": "I have a good feeling about this.",
+      "arabic": "لدي شعور جيد تجاه هذا.",
+      "transliteration": "Ladaiyya shu'ūr jayyid tijāha hādhā.",
+      "category": "Hope",
+      "generated_at": "2026-12-05T02:39:55.844179"
+    },
+    {
+      "english": "We must remain optimistic.",
+      "arabic": "يجب أن نظل متفائلين.",
+      "transliteration": "Yajibu an naẓalla mutafā'ilīn.",
+      "category": "Hope",
+      "generated_at": "2026-12-05T02:39:55.844181"
     }
   ],
-  "last_updated": "2026-12-04T22:10:10.816716"
+  "last_updated": "2026-12-05T02:39:55.844182"
 }
