@@ -2442,7 +2442,28 @@
       "transliteration": "Tasharraftu biliqā’ik.",
       "category": "Small Talk",
       "generated_at": "2026-12-05T17:22:51.135009"
+    },
+    {
+      "english": "You speak Arabic so well!",
+      "arabic": "تتحدث العربية بطلاقة!",
+      "transliteration": "Tatataḥaddathu al-ʿarabiyyata bi-ṭalāqah!",
+      "category": "Compliments",
+      "generated_at": "2026-12-05T21:59:53.641891"
+    },
+    {
+      "english": "That's a beautiful word you used.",
+      "arabic": "كلمة جميلة استخدمتها.",
+      "transliteration": "Kalimatun jamīlatun istakhdamtahā.",
+      "category": "Compliments",
+      "generated_at": "2026-12-05T21:59:53.641902"
+    },
+    {
+      "english": "Your pronunciation is excellent.",
+      "arabic": "نطقك ممتاز جدًا.",
+      "transliteration": "Nuṭquka mumtāzun jiddan.",
+      "category": "Compliments",
+      "generated_at": "2026-12-05T21:59:53.641904"
     }
   ],
-  "last_updated": "2026-12-05T17:22:51.135010"
+  "last_updated": "2026-12-05T21:59:53.641906"
 }
