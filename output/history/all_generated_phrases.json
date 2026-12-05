@@ -2421,7 +2421,28 @@
       "transliteration": "Yajibu an naẓalla mutafā'ilīn.",
       "category": "Hope",
       "generated_at": "2026-12-05T02:39:55.844181"
+    },
+    {
+      "english": "How's your day going?",
+      "arabic": "كيف يومك؟",
+      "transliteration": "Kayfa yawmuk?",
+      "category": "Small Talk",
+      "generated_at": "2026-12-05T17:22:51.134994"
+    },
+    {
+      "english": "What are you up to today?",
+      "arabic": "ماذا تفعل اليوم؟",
+      "transliteration": "Mādhā taf‘al al-yawm?",
+      "category": "Small Talk",
+      "generated_at": "2026-12-05T17:22:51.135008"
+    },
+    {
+      "english": "It's nice to meet you.",
+      "arabic": "تشرفت بلقائك.",
+      "transliteration": "Tasharraftu biliqā’ik.",
+      "category": "Small Talk",
+      "generated_at": "2026-12-05T17:22:51.135009"
     }
   ],
-  "last_updated": "2026-12-05T02:39:55.844182"
+  "last_updated": "2026-12-05T17:22:51.135010"
 }
