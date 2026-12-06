@@ -2484,7 +2484,28 @@
       "transliteration": "Ya lahu min muntazah akhdar raa'i'!",
       "category": "Nature",
       "generated_at": "2026-12-06T01:53:47.225308"
+    },
+    {
+      "english": "Hello, can I help you?",
+      "arabic": "أهلاً، هل أقدر أساعدك؟",
+      "transliteration": "Ahlan, hal aqdar asa'idak?",
+      "category": "Travel",
+      "generated_at": "2026-12-06T17:20:42.829436"
+    },
+    {
+      "english": "Good morning, sir.",
+      "arabic": "صباح الخير يا سيدي.",
+      "transliteration": "Sabah al-khair ya sayyidi.",
+      "category": "Travel",
+      "generated_at": "2026-12-06T17:20:42.829448"
+    },
+    {
+      "english": "Can you repeat that?",
+      "arabic": "ممكن تكرر هذا؟",
+      "transliteration": "Mumkin tukarrir hadha?",
+      "category": "Travel",
+      "generated_at": "2026-12-06T17:20:42.829449"
     }
   ],
-  "last_updated": "2026-12-06T01:53:47.225310"
+  "last_updated": "2026-12-06T17:20:42.829451"
 }
