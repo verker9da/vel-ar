@@ -2463,7 +2463,28 @@
       "transliteration": "Nuṭquka mumtāzun jiddan.",
       "category": "Compliments",
       "generated_at": "2026-12-05T21:59:53.641904"
+    },
+    {
+      "english": "Look at the beautiful sky.",
+      "arabic": "انظر إلى السماء الجميلة.",
+      "transliteration": "Unthur ila as-samaa' al-jameelah.",
+      "category": "Nature",
+      "generated_at": "2026-12-06T01:53:47.225296"
+    },
+    {
+      "english": "The flowers smell so good.",
+      "arabic": "رائحة الزهور جميلة جدًا.",
+      "transliteration": "Ra'ihat al-zuhoor jameelah jiddan.",
+      "category": "Nature",
+      "generated_at": "2026-12-06T01:53:47.225307"
+    },
+    {
+      "english": "What a lovely green park!",
+      "arabic": "يا له من منتزه أخضر رائع!",
+      "transliteration": "Ya lahu min muntazah akhdar raa'i'!",
+      "category": "Nature",
+      "generated_at": "2026-12-06T01:53:47.225308"
     }
   ],
-  "last_updated": "2026-12-05T21:59:53.641906"
+  "last_updated": "2026-12-06T01:53:47.225310"
 }
