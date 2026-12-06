@@ -2505,7 +2505,28 @@
       "transliteration": "Mumkin tukarrir hadha?",
       "category": "Travel",
       "generated_at": "2026-12-06T17:20:42.829449"
+    },
+    {
+      "english": "What time is it now?",
+      "arabic": "كم الساعة الآن؟",
+      "transliteration": "Kam as-sa'ah al-'aan?",
+      "category": "Time",
+      "generated_at": "2026-12-06T22:01:45.797460"
+    },
+    {
+      "english": "It's almost time to go.",
+      "arabic": "حان وقت الذهاب تقريبًا.",
+      "transliteration": "Haan waqt adh-dhahab taqreeban.",
+      "category": "Time",
+      "generated_at": "2026-12-06T22:01:45.797474"
+    },
+    {
+      "english": "We will meet tomorrow morning.",
+      "arabic": "سنلتقي غدًا صباحًا.",
+      "transliteration": "Sanaltqi ghadan sabahan.",
+      "category": "Time",
+      "generated_at": "2026-12-06T22:01:45.797475"
     }
   ],
-  "last_updated": "2026-12-06T17:20:42.829451"
+  "last_updated": "2026-12-06T22:01:45.797476"
 }
