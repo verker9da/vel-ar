@@ -2526,7 +2526,28 @@
       "transliteration": "Sanaltqi ghadan sabahan.",
       "category": "Time",
       "generated_at": "2026-12-06T22:01:45.797475"
+    },
+    {
+      "english": "I'm going to the gym now.",
+      "arabic": "ذاهب إلى النادي الرياضي الآن.",
+      "transliteration": "Dhahib ila an-nadi ar-riyadi al-aan.",
+      "category": "Sports",
+      "generated_at": "2026-12-07T02:03:36.730725"
+    },
+    {
+      "english": "This is a great workout!",
+      "arabic": "هذا تمرين رائع حقًا!",
+      "transliteration": "Hadha tamreen raa'i' haqqan!",
+      "category": "Sports",
+      "generated_at": "2026-12-07T02:03:36.730737"
+    },
+    {
+      "english": "Are you ready for the race?",
+      "arabic": "هل أنت مستعد للسباق؟",
+      "transliteration": "Hal anta musta'id lis-sibaaq?",
+      "category": "Sports",
+      "generated_at": "2026-12-07T02:03:36.730739"
     }
   ],
-  "last_updated": "2026-12-06T22:01:45.797476"
+  "last_updated": "2026-12-07T02:03:36.730741"
 }
