@@ -2547,7 +2547,28 @@
       "transliteration": "Hal anta musta'id lis-sibaaq?",
       "category": "Sports",
       "generated_at": "2026-12-07T02:03:36.730739"
+    },
+    {
+      "english": "How many people?",
+      "arabic": "كم عدد الأشخاص؟",
+      "transliteration": "Kam 'adad al-ashkhaas?",
+      "category": "Numbers",
+      "generated_at": "2026-12-07T22:01:45.075667"
+    },
+    {
+      "english": "Only two, thank God.",
+      "arabic": "اثنان فقط، الحمد لله.",
+      "transliteration": "Ithnaan faqat, al-hamdu lillah.",
+      "category": "Numbers",
+      "generated_at": "2026-12-07T22:01:45.075678"
+    },
+    {
+      "english": "I need three of those.",
+      "arabic": "أحتاج ثلاثة من هذه.",
+      "transliteration": "Ahtaaj thalaathah min haadhihi.",
+      "category": "Numbers",
+      "generated_at": "2026-12-07T22:01:45.075680"
     }
   ],
-  "last_updated": "2026-12-07T02:03:36.730741"
+  "last_updated": "2026-12-07T22:01:45.075682"
 }
