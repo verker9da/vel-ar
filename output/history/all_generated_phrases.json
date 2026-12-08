@@ -2610,7 +2610,28 @@
       "transliteration": "Ayna ghurfat al-qiyas?",
       "category": "Shopping",
       "generated_at": "2026-12-08T06:54:41.880978"
+    },
+    {
+      "english": "Can I see the bank statement, please?",
+      "arabic": "ممكن أشوف كشف الحساب؟",
+      "transliteration": "Mumken ashoof kashf al-hisab?",
+      "category": "Finance",
+      "generated_at": "2026-12-08T20:40:53.346224"
+    },
+    {
+      "english": "I need to deposit this check.",
+      "arabic": "أريد إيداع هذا الشيك.",
+      "transliteration": "Ureed eidaa' hadha al-sheek.",
+      "category": "Finance",
+      "generated_at": "2026-12-08T20:40:53.346236"
+    },
+    {
+      "english": "What's the exchange rate today?",
+      "arabic": "كم سعر الصرف اليوم؟",
+      "transliteration": "Kam si'r al-sarf al-yawm?",
+      "category": "Finance",
+      "generated_at": "2026-12-08T20:40:53.346238"
     }
   ],
-  "last_updated": "2026-12-08T06:54:41.880979"
+  "last_updated": "2026-12-08T20:40:53.346240"
 }
