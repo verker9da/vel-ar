@@ -2568,7 +2568,28 @@
       "transliteration": "Ahtaaj thalaathah min haadhihi.",
       "category": "Numbers",
       "generated_at": "2026-12-07T22:01:45.075680"
+    },
+    {
+      "english": "Let's try to balance our work and life.",
+      "arabic": "لنحاول الموازنة بين عملنا وحياتنا.",
+      "transliteration": "Linaḥāwil al-muwāzanah bayna ʿamalinā wa ḥayātinā.",
+      "category": "Balance",
+      "generated_at": "2026-12-08T03:44:41.912099"
+    },
+    {
+      "english": "Finding balance is key to happiness.",
+      "arabic": "إيجاد التوازن هو مفتاح السعادة.",
+      "transliteration": "Ījād al-tawāzun huwa miftāḥ al-saʿādah.",
+      "category": "Balance",
+      "generated_at": "2026-12-08T03:44:41.912110"
+    },
+    {
+      "english": "Can you keep things in perspective?",
+      "arabic": "هل يمكنك وضع الأمور في نصابها؟",
+      "transliteration": "Hal yumkinuka waḍʿ al-umūr fī niṣābihā?",
+      "category": "Balance",
+      "generated_at": "2026-12-08T03:44:41.912112"
     }
   ],
-  "last_updated": "2026-12-07T22:01:45.075682"
+  "last_updated": "2026-12-08T03:44:41.912114"
 }
