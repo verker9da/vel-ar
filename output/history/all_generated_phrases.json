@@ -2589,7 +2589,28 @@
       "transliteration": "Hal yumkinuka waḍʿ al-umūr fī niṣābihā?",
       "category": "Balance",
       "generated_at": "2026-12-08T03:44:41.912112"
+    },
+    {
+      "english": "I want to buy this, please.",
+      "arabic": "أريد شراء هذا، من فضلك.",
+      "transliteration": "Ureed shira'a hatha, min fadlik.",
+      "category": "Shopping",
+      "generated_at": "2026-12-08T06:54:41.880963"
+    },
+    {
+      "english": "Do you have this in another color?",
+      "arabic": "هل لديكم هذا بلون آخر؟",
+      "transliteration": "Hal ladaykum hatha bi-lawn akhar?",
+      "category": "Shopping",
+      "generated_at": "2026-12-08T06:54:41.880976"
+    },
+    {
+      "english": "Where is the fitting room?",
+      "arabic": "أين غرفة القياس؟",
+      "transliteration": "Ayna ghurfat al-qiyas?",
+      "category": "Shopping",
+      "generated_at": "2026-12-08T06:54:41.880978"
     }
   ],
-  "last_updated": "2026-12-08T03:44:41.912114"
+  "last_updated": "2026-12-08T06:54:41.880979"
 }
