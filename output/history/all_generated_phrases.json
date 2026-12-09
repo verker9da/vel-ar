@@ -2673,7 +2673,28 @@
       "transliteration": "Isma' jayyidan, thumma takallam.",
       "category": "Self Improvement",
       "generated_at": "2026-12-09T05:01:18.737419"
+    },
+    {
+      "english": "Can you help me with this?",
+      "arabic": "هل يمكنك مساعدتي في هذا؟",
+      "transliteration": "Hal yumkinuka musa'adati fi hadha?",
+      "category": "School",
+      "generated_at": "2026-12-09T23:35:59.757267"
+    },
+    {
+      "english": "I didn't understand that.",
+      "arabic": "لم أفهم ذلك.",
+      "transliteration": "Lam afham dhalik.",
+      "category": "School",
+      "generated_at": "2026-12-09T23:35:59.757278"
+    },
+    {
+      "english": "Please repeat that, please.",
+      "arabic": "من فضلك أعد ذلك.",
+      "transliteration": "Min fadlik a'id dhalik.",
+      "category": "School",
+      "generated_at": "2026-12-09T23:35:59.757280"
     }
   ],
-  "last_updated": "2026-12-09T05:01:18.737421"
+  "last_updated": "2026-12-09T23:35:59.757282"
 }
