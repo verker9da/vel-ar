@@ -2631,7 +2631,28 @@
       "transliteration": "Kam si'r al-sarf al-yawm?",
       "category": "Finance",
       "generated_at": "2026-12-08T20:40:53.346238"
+    },
+    {
+      "english": "You're doing great! Keep it up.",
+      "arabic": "أحسنت! استمر.",
+      "transliteration": "Ahsant! Istamirr.",
+      "category": "Motivation",
+      "generated_at": "2026-12-09T00:56:28.220433"
+    },
+    {
+      "english": "Every word you learn counts.",
+      "arabic": "كل كلمة تتعلمها مهمة.",
+      "transliteration": "Kull kalima tata'allamuha muhimma.",
+      "category": "Motivation",
+      "generated_at": "2026-12-09T00:56:28.220447"
+    },
+    {
+      "english": "Don't worry about mistakes.",
+      "arabic": "لا تقلق بشأن الأخطاء.",
+      "transliteration": "La taqlaq bisha'n al-akhta'.",
+      "category": "Motivation",
+      "generated_at": "2026-12-09T00:56:28.220448"
     }
   ],
-  "last_updated": "2026-12-08T20:40:53.346240"
+  "last_updated": "2026-12-09T00:56:28.220450"
 }
