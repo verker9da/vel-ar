@@ -2694,7 +2694,28 @@
       "transliteration": "Min fadlik a'id dhalik.",
       "category": "School",
       "generated_at": "2026-12-09T23:35:59.757280"
+    },
+    {
+      "english": "Hello, how are you doing?",
+      "arabic": "مرحباً، كيف حالك؟",
+      "transliteration": "Marhaban, kayfa haluk?",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-10T05:13:42.411783"
+    },
+    {
+      "english": "I'm fine, thank you.",
+      "arabic": "أنا بخير، شكراً لك.",
+      "transliteration": "Ana bikhayr, shukran lak.",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-10T05:13:42.411797"
+    },
+    {
+      "english": "What's your name?",
+      "arabic": "ما اسمك؟",
+      "transliteration": "Ma ismuk?",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-10T05:13:42.411798"
     }
   ],
-  "last_updated": "2026-12-09T23:35:59.757282"
+  "last_updated": "2026-12-10T05:13:42.411800"
 }
