@@ -2715,7 +2715,28 @@
       "transliteration": "Ma ismuk?",
       "category": "Basic Phrases",
       "generated_at": "2026-12-10T05:13:42.411798"
+    },
+    {
+      "english": "This rhythm is amazing!",
+      "arabic": "هذا الإيقاع مدهش!",
+      "transliteration": "Hatha al-iqaa' mudhish!",
+      "category": "Music",
+      "generated_at": "2026-12-10T09:00:56.981782"
+    },
+    {
+      "english": "I really like this melody.",
+      "arabic": "تعجبني هذه النغمة حقاً.",
+      "transliteration": "Tu'jibuni hathihi an-naghmah haqqan.",
+      "category": "Music",
+      "generated_at": "2026-12-10T09:00:56.981795"
+    },
+    {
+      "english": "Can you turn up the volume?",
+      "arabic": "هل يمكنك رفع الصوت؟",
+      "transliteration": "Hal yumkinuka raf' as-sawt?",
+      "category": "Music",
+      "generated_at": "2026-12-10T09:00:56.981798"
     }
   ],
-  "last_updated": "2026-12-10T05:13:42.411800"
+  "last_updated": "2026-12-10T09:00:56.981800"
 }
