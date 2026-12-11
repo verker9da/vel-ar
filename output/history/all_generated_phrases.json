@@ -2757,7 +2757,28 @@
       "transliteration": "Ana mubtahijun bihadha!",
       "category": "Joy",
       "generated_at": "2026-12-11T01:46:11.881023"
+    },
+    {
+      "english": "It's a pleasure to meet you.",
+      "arabic": "سررت بلقائك.",
+      "transliteration": "Surirtu biliqaa'ik.",
+      "category": "Introductions",
+      "generated_at": "2026-12-11T07:16:31.204584"
+    },
+    {
+      "english": "I'm happy to be here.",
+      "arabic": "أنا سعيد لوجودي هنا.",
+      "transliteration": "Ana sa'eed liwujoodi huna.",
+      "category": "Introductions",
+      "generated_at": "2026-12-11T07:16:31.204602"
+    },
+    {
+      "english": "What brings you here?",
+      "arabic": "ما الذي أتى بك إلى هنا؟",
+      "transliteration": "Ma alladhi ata bika ila huna?",
+      "category": "Introductions",
+      "generated_at": "2026-12-11T07:16:31.204604"
     }
   ],
-  "last_updated": "2026-12-11T01:46:11.881025"
+  "last_updated": "2026-12-11T07:16:31.204607"
 }
