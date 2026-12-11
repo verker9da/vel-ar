@@ -2778,7 +2778,28 @@
       "transliteration": "Ma alladhi ata bika ila huna?",
       "category": "Introductions",
       "generated_at": "2026-12-11T07:16:31.204604"
+    },
+    {
+      "english": "Forgive me, it was unintentional.",
+      "arabic": "سامحني، لم يكن الأمر مقصوداً.",
+      "transliteration": "Samihni, lam yakun al-amru maqsoodan.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-11T10:37:28.593237"
+    },
+    {
+      "english": "I ask for your forgiveness.",
+      "arabic": "ألتمس عفوك.",
+      "transliteration": "Altamisu 'afwak.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-11T10:37:28.593248"
+    },
+    {
+      "english": "Please accept my apology.",
+      "arabic": "تفضل بقبول اعتذاري.",
+      "transliteration": "Tafaddal bi-quboolii'tidhari.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-11T10:37:28.593250"
     }
   ],
-  "last_updated": "2026-12-11T07:16:31.204607"
+  "last_updated": "2026-12-11T10:37:28.593252"
 }
