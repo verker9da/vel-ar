@@ -2841,7 +2841,28 @@
       "transliteration": "Anta tubli bala'an hasanan, wasil!",
       "category": "Inspiration",
       "generated_at": "2026-12-12T07:12:43.075199"
+    },
+    {
+      "english": "I need help, please.",
+      "arabic": "أحتاج مساعدة, من فضلك.",
+      "transliteration": "Ahtaj musa'ada, min fadlak.",
+      "category": "Emergency",
+      "generated_at": "2026-12-12T10:44:36.321879"
+    },
+    {
+      "english": "Where is the nearest hospital?",
+      "arabic": "أين أقرب مستشفى؟",
+      "transliteration": "Ayn aqrab mustashfa?",
+      "category": "Emergency",
+      "generated_at": "2026-12-12T10:44:36.321890"
+    },
+    {
+      "english": "Call an ambulance, quickly!",
+      "arabic": "اتصل بالإسعاف, بسرعة!",
+      "transliteration": "Ittasil bil-is'af, bisur'a!",
+      "category": "Emergency",
+      "generated_at": "2026-12-12T10:44:36.321891"
     }
   ],
-  "last_updated": "2026-12-12T07:12:43.075201"
+  "last_updated": "2026-12-12T10:44:36.321893"
 }
