@@ -2820,7 +2820,28 @@
       "transliteration": "Ahlan, ma al-jadeed?",
       "category": "Greetings",
       "generated_at": "2026-12-12T01:44:08.292411"
+    },
+    {
+      "english": "Every step forward is progress.",
+      "arabic": "كل خطوة للأمام هي تقدم.",
+      "transliteration": "Kull khatwa lil-amam hiya taqaddum.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-12T07:12:43.075185"
+    },
+    {
+      "english": "Don't give up, keep trying.",
+      "arabic": "لا تستسلم، استمر في المحاولة.",
+      "transliteration": "La tastaslim, istamirr fil-muhawala.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-12T07:12:43.075197"
+    },
+    {
+      "english": "You're doing great, keep going!",
+      "arabic": "أنت تبلي بلاءً حسنًا، واصل!",
+      "transliteration": "Anta tubli bala'an hasanan, wasil!",
+      "category": "Inspiration",
+      "generated_at": "2026-12-12T07:12:43.075199"
     }
   ],
-  "last_updated": "2026-12-12T01:44:08.292412"
+  "last_updated": "2026-12-12T07:12:43.075201"
 }
