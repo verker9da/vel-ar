@@ -2799,7 +2799,28 @@
       "transliteration": "Tafaddal bi-quboolii'tidhari.",
       "category": "Forgiveness",
       "generated_at": "2026-12-11T10:37:28.593250"
+    },
+    {
+      "english": "Good morning, hope you slept well.",
+      "arabic": "صباح الخير، أتمنى أن تكون نمت جيداً.",
+      "transliteration": "Sabah al-khair, atamanna an takun namta jayyidan.",
+      "category": "Greetings",
+      "generated_at": "2026-12-12T01:44:08.292397"
+    },
+    {
+      "english": "Welcome! Glad to see you.",
+      "arabic": "أهلاً وسهلاً! سعيد برؤيتك.",
+      "transliteration": "Ahlan wa sahlan! Sa'eed bi ru'yatik.",
+      "category": "Greetings",
+      "generated_at": "2026-12-12T01:44:08.292410"
+    },
+    {
+      "english": "Hi there, what's new?",
+      "arabic": "أهلاً، ما الجديد؟",
+      "transliteration": "Ahlan, ma al-jadeed?",
+      "category": "Greetings",
+      "generated_at": "2026-12-12T01:44:08.292411"
     }
   ],
-  "last_updated": "2026-12-11T10:37:28.593252"
+  "last_updated": "2026-12-12T01:44:08.292412"
 }
