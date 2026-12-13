@@ -2883,7 +2883,28 @@
       "transliteration": "Allah yu'tik kulla khayr.",
       "category": "Kindness",
       "generated_at": "2026-12-13T00:21:12.555009"
+    },
+    {
+      "english": "What a beautiful home you have!",
+      "arabic": "ما شاء الله، بيت جميل جداً!",
+      "transliteration": "Masha'Allah, bayt jameel jiddan!",
+      "category": "Culture",
+      "generated_at": "2026-12-13T05:43:35.869104"
+    },
+    {
+      "english": "Please, have some more tea.",
+      "arabic": "تفضل، خذ المزيد من الشاي.",
+      "transliteration": "Tafaddal, khudh al-mazeed min ash-shay.",
+      "category": "Culture",
+      "generated_at": "2026-12-13T05:43:35.869116"
+    },
+    {
+      "english": "How was your trip?",
+      "arabic": "كيف كانت رحلتك؟",
+      "transliteration": "Kayfa kanat rihlatuk?",
+      "category": "Culture",
+      "generated_at": "2026-12-13T05:43:35.869118"
     }
   ],
-  "last_updated": "2026-12-13T00:21:12.555011"
+  "last_updated": "2026-12-13T05:43:35.869119"
 }
