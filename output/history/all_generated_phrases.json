@@ -2862,7 +2862,28 @@
       "transliteration": "Ittasil bil-is'af, bisur'a!",
       "category": "Emergency",
       "generated_at": "2026-12-12T10:44:36.321891"
+    },
+    {
+      "english": "Your generosity is truly amazing.",
+      "arabic": "كرمك مدهش حقاً.",
+      "transliteration": "Karamuka mudhishun haqqan.",
+      "category": "Kindness",
+      "generated_at": "2026-12-13T00:21:12.554993"
+    },
+    {
+      "english": "You have a good heart.",
+      "arabic": "قلبك طيب.",
+      "transliteration": "Qalbuka tayyib.",
+      "category": "Kindness",
+      "generated_at": "2026-12-13T00:21:12.555007"
+    },
+    {
+      "english": "May good things happen to you.",
+      "arabic": "الله يعطيك كل خير.",
+      "transliteration": "Allah yu'tik kulla khayr.",
+      "category": "Kindness",
+      "generated_at": "2026-12-13T00:21:12.555009"
     }
   ],
-  "last_updated": "2026-12-12T10:44:36.321893"
+  "last_updated": "2026-12-13T00:21:12.555011"
 }
