@@ -2946,7 +2946,28 @@
       "transliteration": "Lina'taqbil qareeban.",
       "category": "Friendship",
       "generated_at": "2026-12-13T23:58:50.861259"
+    },
+    {
+      "english": "I like this shirt.",
+      "arabic": "أحب هذا القميص.",
+      "transliteration": "Uhibbu hatha al-qamees.",
+      "category": "Clothes",
+      "generated_at": "2026-12-14T05:17:36.165079"
+    },
+    {
+      "english": "Where is my jacket?",
+      "arabic": "أين سترتي؟",
+      "transliteration": "Ayna sittarati?",
+      "category": "Clothes",
+      "generated_at": "2026-12-14T05:17:36.165094"
+    },
+    {
+      "english": "This dress is beautiful.",
+      "arabic": "هذا الفستان جميل.",
+      "transliteration": "Hatha al-fustan jameel.",
+      "category": "Clothes",
+      "generated_at": "2026-12-14T05:17:36.165096"
     }
   ],
-  "last_updated": "2026-12-13T23:58:50.861260"
+  "last_updated": "2026-12-14T05:17:36.165097"
 }
