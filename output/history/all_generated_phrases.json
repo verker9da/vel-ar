@@ -2967,7 +2967,28 @@
       "transliteration": "Hatha al-fustan jameel.",
       "category": "Clothes",
       "generated_at": "2026-12-14T05:17:36.165096"
+    },
+    {
+      "english": "Thank you so much, my friend.",
+      "arabic": "شكراً جزيلاً يا صديقي.",
+      "transliteration": "Shukran jazeelan ya sadeeqi.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-14T09:09:35.963524"
+    },
+    {
+      "english": "I really appreciate your help.",
+      "arabic": "أقدر مساعدتك حقاً.",
+      "transliteration": "Uqaddiru musa'adatak haqqan.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-14T09:09:35.963538"
+    },
+    {
+      "english": "That was very kind of you.",
+      "arabic": "هذا لطف كبير منك.",
+      "transliteration": "Hadha lutfun kabeerun mink.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-14T09:09:35.963539"
     }
   ],
-  "last_updated": "2026-12-14T05:17:36.165097"
+  "last_updated": "2026-12-14T09:09:35.963541"
 }
