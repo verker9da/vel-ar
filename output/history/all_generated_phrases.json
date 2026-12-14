@@ -2925,7 +2925,28 @@
       "transliteration": "Istakshif ihtimaalaat jadeedah al-aan.",
       "category": "Creativity",
       "generated_at": "2026-12-13T08:53:01.393285"
+    },
+    {
+      "english": "You are a good friend.",
+      "arabic": "أنت صديق جيد.",
+      "transliteration": "Anta sadiqun jayyid.",
+      "category": "Friendship",
+      "generated_at": "2026-12-13T23:58:50.861244"
+    },
+    {
+      "english": "I am happy to see you.",
+      "arabic": "يسعدني رؤيتك.",
+      "transliteration": "Yus'iduni ru'yatak.",
+      "category": "Friendship",
+      "generated_at": "2026-12-13T23:58:50.861257"
+    },
+    {
+      "english": "Let's hang out soon.",
+      "arabic": "لنتقابل قريباً.",
+      "transliteration": "Lina'taqbil qareeban.",
+      "category": "Friendship",
+      "generated_at": "2026-12-13T23:58:50.861259"
     }
   ],
-  "last_updated": "2026-12-13T08:53:01.393286"
+  "last_updated": "2026-12-13T23:58:50.861260"
 }
