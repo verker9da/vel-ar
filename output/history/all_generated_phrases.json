@@ -2988,7 +2988,28 @@
       "transliteration": "Hadha lutfun kabeerun mink.",
       "category": "Gratitude",
       "generated_at": "2026-12-14T09:09:35.963539"
+    },
+    {
+      "english": "One black coffee, please.",
+      "arabic": "قهوة سوداء واحدة، من فضلك.",
+      "transliteration": "Qahwa sawdaa' waahida, min fadlik.",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-15T05:26:31.206037"
+    },
+    {
+      "english": "Can I have a latte?",
+      "arabic": "ممكن آخذ لاتيه؟",
+      "transliteration": "Mumkin aakhudh latte?",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-15T05:26:31.206048"
+    },
+    {
+      "english": "What kind of pastries do you have?",
+      "arabic": "ما أنواع المعجنات عندكم؟",
+      "transliteration": "Maa anwaa' al-mu'ajjanat 'indakum?",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-15T05:26:31.206050"
     }
   ],
-  "last_updated": "2026-12-14T09:09:35.963541"
+  "last_updated": "2026-12-15T05:26:31.206051"
 }
