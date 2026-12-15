@@ -3009,7 +3009,28 @@
       "transliteration": "Maa anwaa' al-mu'ajjanat 'indakum?",
       "category": "Coffee Shop",
       "generated_at": "2026-12-15T05:26:31.206050"
+    },
+    {
+      "english": "I am so happy today!",
+      "arabic": "أنا سعيد جدًا اليوم!",
+      "transliteration": "Ana sa'eed jiddan al-yawm!",
+      "category": "Emotions",
+      "generated_at": "2026-12-15T11:38:53.459822"
+    },
+    {
+      "english": "This is very annoying.",
+      "arabic": "هذا مزعج للغاية.",
+      "transliteration": "Hadha muz'ij lil-ghayah.",
+      "category": "Emotions",
+      "generated_at": "2026-12-15T11:38:53.459835"
+    },
+    {
+      "english": "Are you surprised by this?",
+      "arabic": "هل أنت متفاجئ بهذا؟",
+      "transliteration": "Hal anta mutafaji' bi-hadha?",
+      "category": "Emotions",
+      "generated_at": "2026-12-15T11:38:53.459836"
     }
   ],
-  "last_updated": "2026-12-15T05:26:31.206051"
+  "last_updated": "2026-12-15T11:38:53.459838"
 }
