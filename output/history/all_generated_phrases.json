@@ -3030,7 +3030,28 @@
       "transliteration": "Hal anta mutafaji' bi-hadha?",
       "category": "Emotions",
       "generated_at": "2026-12-15T11:38:53.459836"
+    },
+    {
+      "english": "I'm really getting the hang of this!",
+      "arabic": "أنا حقًا أصبحت أفهم الأمر!",
+      "transliteration": "Ana haqqan asbahtu afham al-amr!",
+      "category": "Confidence",
+      "generated_at": "2026-12-15T15:08:16.080073"
+    },
+    {
+      "english": "This Arabic is becoming clearer.",
+      "arabic": "هذه العربية بدأت تتضح لي.",
+      "transliteration": "Hadhihi al-'arabiyyah bada'at tatadahah lee.",
+      "category": "Confidence",
+      "generated_at": "2026-12-15T15:08:16.080085"
+    },
+    {
+      "english": "I feel more confident speaking.",
+      "arabic": "أشعر بثقة أكبر في الكلام.",
+      "transliteration": "Ash'ur bi-thiqah akbar fil-kalam.",
+      "category": "Confidence",
+      "generated_at": "2026-12-15T15:08:16.080087"
     }
   ],
-  "last_updated": "2026-12-15T11:38:53.459838"
+  "last_updated": "2026-12-15T15:08:16.080088"
 }
