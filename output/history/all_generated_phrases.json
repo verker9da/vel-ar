@@ -3135,7 +3135,28 @@
       "transliteration": "Al-kalb yanbah bi-sawt 'alin.",
       "category": "Animals",
       "generated_at": "2026-12-16T19:02:27.462341"
+    },
+    {
+      "english": "This red shirt is very nice.",
+      "arabic": "هذا القميص الأحمر جميل جداً.",
+      "transliteration": "Hatha al-qamees al-ahmar jameel jiddan.",
+      "category": "Colors",
+      "generated_at": "2026-12-16T22:18:49.313042"
+    },
+    {
+      "english": "I like the blue sky.",
+      "arabic": "أحب السماء الزرقاء.",
+      "transliteration": "Uhibbu as-sama' az-zarqaa'.",
+      "category": "Colors",
+      "generated_at": "2026-12-16T22:18:49.313055"
+    },
+    {
+      "english": "The green grass is soft.",
+      "arabic": "العشب الأخضر ناعم.",
+      "transliteration": "Al-'ushb al-akhdar na'im.",
+      "category": "Colors",
+      "generated_at": "2026-12-16T22:18:49.313056"
     }
   ],
-  "last_updated": "2026-12-16T19:02:27.462342"
+  "last_updated": "2026-12-16T22:18:49.313057"
 }
