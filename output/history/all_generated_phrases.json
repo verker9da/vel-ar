@@ -3093,7 +3093,28 @@
       "transliteration": "Akhi daa'iman bijanibi.",
       "category": "Family Terms",
       "generated_at": "2026-12-16T07:08:11.198019"
+    },
+    {
+      "english": "I’d like a coffee, please.",
+      "arabic": "أود فنجان قهوة، من فضلك.",
+      "transliteration": "Awad finjan qahwa, min fadlik.",
+      "category": "Food",
+      "generated_at": "2026-12-16T09:20:29.318763"
+    },
+    {
+      "english": "Can I see the menu?",
+      "arabic": "هل يمكنني رؤية القائمة؟",
+      "transliteration": "Hal yumkinuni ru’yat al-qa’imah?",
+      "category": "Food",
+      "generated_at": "2026-12-16T09:20:29.318777"
+    },
+    {
+      "english": "What do you recommend?",
+      "arabic": "ماذا تقترح؟",
+      "transliteration": "Madha taqtarih?",
+      "category": "Food",
+      "generated_at": "2026-12-16T09:20:29.318778"
     }
   ],
-  "last_updated": "2026-12-16T07:08:11.198021"
+  "last_updated": "2026-12-16T09:20:29.318780"
 }
