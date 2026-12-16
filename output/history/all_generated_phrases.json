@@ -3072,7 +3072,28 @@
       "transliteration": "Ahtaju litahdeeth baramiji.",
       "category": "Technology",
       "generated_at": "2026-12-16T03:50:58.176202"
+    },
+    {
+      "english": "My mother is my best friend.",
+      "arabic": "أمي، هي صديقتي المقربة.",
+      "transliteration": "Ummi, hiya sadeeqati al-muqarrabah.",
+      "category": "Family Terms",
+      "generated_at": "2026-12-16T07:08:11.198006"
+    },
+    {
+      "english": "My father taught me everything.",
+      "arabic": "أبي علمني كل شيء.",
+      "transliteration": "Abi 'allamani kulla shay'.",
+      "category": "Family Terms",
+      "generated_at": "2026-12-16T07:08:11.198017"
+    },
+    {
+      "english": "My brother is always there for me.",
+      "arabic": "أخي دائمًا بجانبي.",
+      "transliteration": "Akhi daa'iman bijanibi.",
+      "category": "Family Terms",
+      "generated_at": "2026-12-16T07:08:11.198019"
     }
   ],
-  "last_updated": "2026-12-16T03:50:58.176203"
+  "last_updated": "2026-12-16T07:08:11.198021"
 }
