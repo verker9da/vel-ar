@@ -3114,7 +3114,28 @@
       "transliteration": "Madha taqtarih?",
       "category": "Food",
       "generated_at": "2026-12-16T09:20:29.318778"
+    },
+    {
+      "english": "The cat is sleeping soundly.",
+      "arabic": "القط نائم بعمق.",
+      "transliteration": "Al-qitt na'im bi-'umq.",
+      "category": "Animals",
+      "generated_at": "2026-12-16T19:02:27.462327"
+    },
+    {
+      "english": "Look at that beautiful bird!",
+      "arabic": "انظر إلى هذا الطائر الجميل!",
+      "transliteration": "Unzur ila hadha al-ta'ir al-jameel!",
+      "category": "Animals",
+      "generated_at": "2026-12-16T19:02:27.462340"
+    },
+    {
+      "english": "The dog is barking loudly.",
+      "arabic": "الكلب ينبح بصوت عالٍ.",
+      "transliteration": "Al-kalb yanbah bi-sawt 'alin.",
+      "category": "Animals",
+      "generated_at": "2026-12-16T19:02:27.462341"
     }
   ],
-  "last_updated": "2026-12-16T09:20:29.318780"
+  "last_updated": "2026-12-16T19:02:27.462342"
 }
