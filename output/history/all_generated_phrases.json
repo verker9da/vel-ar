@@ -3051,7 +3051,28 @@
       "transliteration": "Ash'ur bi-thiqah akbar fil-kalam.",
       "category": "Confidence",
       "generated_at": "2026-12-15T15:08:16.080087"
+    },
+    {
+      "english": "My laptop is very slow.",
+      "arabic": "حاسوبي المحمول بطيء جداً.",
+      "transliteration": "Hasoubi al-mahmool batee' jiddan.",
+      "category": "Technology",
+      "generated_at": "2026-12-16T03:50:58.176186"
+    },
+    {
+      "english": "Can you send me the file?",
+      "arabic": "هل يمكنك إرسال الملف لي؟",
+      "transliteration": "Hal yumkinuka irsal al-malaff lee?",
+      "category": "Technology",
+      "generated_at": "2026-12-16T03:50:58.176200"
+    },
+    {
+      "english": "I need to update my software.",
+      "arabic": "أحتاج لتحديث برامجي.",
+      "transliteration": "Ahtaju litahdeeth baramiji.",
+      "category": "Technology",
+      "generated_at": "2026-12-16T03:50:58.176202"
     }
   ],
-  "last_updated": "2026-12-15T15:08:16.080088"
+  "last_updated": "2026-12-16T03:50:58.176203"
 }
