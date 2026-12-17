@@ -3198,7 +3198,28 @@
       "transliteration": "Haawil an takuna yaduka thaabitah.",
       "category": "Balance",
       "generated_at": "2026-12-17T15:16:01.524444"
+    },
+    {
+      "english": "My arm is really sore.",
+      "arabic": "ذراعي تؤلمني حقًا.",
+      "transliteration": "Dhirā'ī tu'limunī ḥaqqan.",
+      "category": "Body Parts",
+      "generated_at": "2026-12-17T19:16:01.010038"
+    },
+    {
+      "english": "I think I broke my finger.",
+      "arabic": "أعتقد أنني كسرت إصبعي.",
+      "transliteration": "A'taqidu annanī kasartu iṣba'ī.",
+      "category": "Body Parts",
+      "generated_at": "2026-12-17T19:16:01.010053"
+    },
+    {
+      "english": "My back hurts when I bend.",
+      "arabic": "ظهري يؤلمني عند الانحناء.",
+      "transliteration": "ẓahrī yu'limunī 'inda al-inḥinā'.",
+      "category": "Body Parts",
+      "generated_at": "2026-12-17T19:16:01.010054"
     }
   ],
-  "last_updated": "2026-12-17T15:16:01.524447"
+  "last_updated": "2026-12-17T19:16:01.010056"
 }
