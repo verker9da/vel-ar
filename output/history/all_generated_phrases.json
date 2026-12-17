@@ -3156,7 +3156,28 @@
       "transliteration": "Al-'ushb al-akhdar na'im.",
       "category": "Colors",
       "generated_at": "2026-12-16T22:18:49.313056"
+    },
+    {
+      "english": "Do you have this smaller?",
+      "arabic": "هل يوجد مقاس أصغر؟",
+      "transliteration": "Hal yujad maqas asghar?",
+      "category": "Shopping",
+      "generated_at": "2026-12-17T01:36:44.066886"
+    },
+    {
+      "english": "Do you have this larger?",
+      "arabic": "هل يوجد مقاس أكبر؟",
+      "transliteration": "Hal yujad maqas akbar?",
+      "category": "Shopping",
+      "generated_at": "2026-12-17T01:36:44.066927"
+    },
+    {
+      "english": "I'm just looking, thanks.",
+      "arabic": "أنا فقط أنظر، شكراً.",
+      "transliteration": "Ana faqat andhur, shukran.",
+      "category": "Shopping",
+      "generated_at": "2026-12-17T01:36:44.066928"
     }
   ],
-  "last_updated": "2026-12-16T22:18:49.313057"
+  "last_updated": "2026-12-17T01:36:44.066930"
 }
