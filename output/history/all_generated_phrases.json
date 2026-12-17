@@ -3177,7 +3177,28 @@
       "transliteration": "Ana faqat andhur, shukran.",
       "category": "Shopping",
       "generated_at": "2026-12-17T01:36:44.066928"
+    },
+    {
+      "english": "We need to find equilibrium, you know?",
+      "arabic": "نحتاج لإيجاد التوازن، أتعرف؟",
+      "transliteration": "Nahtaju li-eejaadi al-tawaazun, ata'rif?",
+      "category": "Balance",
+      "generated_at": "2026-12-17T15:16:01.524421"
+    },
+    {
+      "english": "It's about getting things right.",
+      "arabic": "الأمر يتعلق بإتقان الأمور.",
+      "transliteration": "Al-amru yata'allaqu bi-itqaan al-umoor.",
+      "category": "Balance",
+      "generated_at": "2026-12-17T15:16:01.524442"
+    },
+    {
+      "english": "Try to have a steady hand.",
+      "arabic": "حاول أن تكون يدك ثابتة.",
+      "transliteration": "Haawil an takuna yaduka thaabitah.",
+      "category": "Balance",
+      "generated_at": "2026-12-17T15:16:01.524444"
     }
   ],
-  "last_updated": "2026-12-17T01:36:44.066930"
+  "last_updated": "2026-12-17T15:16:01.524447"
 }
