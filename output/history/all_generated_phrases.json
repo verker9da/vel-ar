@@ -3282,7 +3282,28 @@
       "transliteration": "Hafidh 'ala ma'nawiyyaatik.",
       "category": "Hope",
       "generated_at": "2026-12-18T19:12:41.156863"
+    },
+    {
+      "english": "Can I see the menu, please?",
+      "arabic": "هل يمكنني رؤية القائمة، من فضلك؟",
+      "transliteration": "Hal yumkinuni ru'yat al-qa'imah, min fadlik?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-18T23:52:53.470163"
+    },
+    {
+      "english": "We’d like a table for two.",
+      "arabic": "نريد طاولة لشخصين.",
+      "transliteration": "Nurid tawilah lishakhsayn.",
+      "category": "Restaurant",
+      "generated_at": "2026-12-18T23:52:53.470173"
+    },
+    {
+      "english": "Is this seat taken?",
+      "arabic": "هل هذا المقعد مشغول؟",
+      "transliteration": "Hal hatha al-maq'ad mashghul?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-18T23:52:53.470175"
     }
   ],
-  "last_updated": "2026-12-18T19:12:41.156864"
+  "last_updated": "2026-12-18T23:52:53.470177"
 }
