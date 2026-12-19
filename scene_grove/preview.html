@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1080, height=1920">
+<title>Velocity · Grove Quest</title>
+<link rel="stylesheet" href="script-font.css">
+<link rel="stylesheet" href="grove.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="world" width="1080" height="1920"></canvas>
+
+  <div id="hud">
+    <div id="topbar">
+      <div class="tb-flag"><img id="flagImg" alt=""></div>
+      <div class="brand-text"><b id="brandTop">VELOCITY</b><span id="brandBottom">SPANISH</span></div>
+    </div>
+    <div id="stats">
+      <div class="pill stat" id="coinPill"><svg viewBox="0 0 40 40" class="coin-ico"><circle cx="20" cy="20" r="17" fill="#FFC62E" stroke="#C98A0A" stroke-width="3"/><circle cx="20" cy="20" r="10" fill="none" stroke="#FFE58A" stroke-width="3"/></svg><b id="coins">0</b></div>
+      <div class="pill stat" id="xpPill"><svg viewBox="0 0 40 40" class="star-ico"><path d="M20 3 L25 15 L38 16 L28 25 L31 38 L20 31 L9 38 L12 25 L2 16 L15 15Z" fill="#FFD84D" stroke="#C98A0A" stroke-width="2.5" stroke-linejoin="round"/></svg><b id="xp">0</b><i>XP</i></div>
+    </div>
+    <div id="track"><span class="track-label">QUEST</span>
+      <div class="vine"><div class="vine-fill" id="vineFill"></div></div>
+      <div class="node" id="node0"><span>1</span></div>
+      <div class="node" id="node1"><span>2</span></div>
+      <div class="node" id="node2"><span>3</span></div>
+      <div class="chest" id="chest"><svg viewBox="0 0 64 56"><rect x="6" y="22" width="52" height="30" rx="6" fill="#B5652B" stroke="#6B3510" stroke-width="4"/><path d="M6 26 C6 8 58 8 58 26Z" fill="#D9843F" stroke="#6B3510" stroke-width="4"/><rect x="27" y="22" width="10" height="14" rx="3" fill="#FFD84D" stroke="#6B3510" stroke-width="3"/></svg></div>
+    </div>
+  </div>
+
+  <div id="hook">
+    <div class="hook-q">Can you say these<br>in <span id="hookLang">Spanish</span>?</div>
+    <div class="hook-sub"><b id="hookN">3</b> quests · guess before <span class="heroName">Sprout</span>!</div>
+  </div>
+
+  <div id="quest" class="card">
+    <div class="card-head">
+      <span class="ribbon" id="questNo">QUEST 1/3</span>
+      <span class="chip" id="questCat">Love</span>
+      <span class="lang-label en-tag"><i class="dot en"></i>ENGLISH</span>
+    </div>
+    <div id="enText" class="en-text"></div>
+  </div>
+
+  <div id="guess" class="card">
+    <div class="g-ring"><svg viewBox="0 0 120 120"><circle class="g-bg" cx="60" cy="60" r="52"/><circle id="gArc" class="g-arc" cx="60" cy="60" r="52"/></svg><b id="gNum">3</b></div>
+    <div class="g-text"><b>GUESS IT!</b><span>Say it in <i id="gLang">Spanish</i> first!</span></div>
+  </div>
+
+  <div id="answer" class="card">
+    <div class="lang-label gold"><i class="dot nat"></i><span id="natLabel">ESPAÑOL</span></div>
+    <div id="tiles" class="tiles"></div>
+    <div id="sayLike" class="say-like"><span class="say-tag" id="sayTag">SAY IT LIKE</span><span id="sayText"></span></div>
+  </div>
+
+  <div id="turn"><div class="mic"><svg viewBox="0 0 40 40"><rect x="13" y="4" width="14" height="22" rx="7" fill="#fff"/><path d="M8 19 C8 33 32 33 32 19" stroke="#fff" stroke-width="3.5" fill="none" stroke-linecap="round"/><path d="M20 31 V37" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/></svg><i class="ring r1"></i><i class="ring r2"></i></div><b>YOUR TURN · SAY IT!</b></div>
+
+  <div id="praise"><span id="praiseText">PERFECT!</span><b>+10 XP</b></div>
+
+  <div id="outro">
+    <div class="outro-ribbon">QUEST COMPLETE!</div>
+    <div class="outro-stars"><i id="star0">★</i><i id="star1">★</i><i id="star2">★</i></div>
+    <div class="outro-xp" id="outroXp">+30 XP</div>
+    <div id="ask">How many did you get?<br><b>Comment <span id="askNums">1, 2 or 3</span>!</b></div>
+    <div class="outro-follow"><svg class="bell" viewBox="0 0 40 40"><path d="M20 5 C12 5 10 12 10 18 V25 L6 30 H34 L30 25 V18 C30 12 28 5 20 5Z" fill="#FFD84D" stroke="#7A4A00" stroke-width="2.5" stroke-linejoin="round"/><circle cx="20" cy="33" r="4" fill="#FFD84D" stroke="#7A4A00" stroke-width="2.5"/></svg><b>FOLLOW</b><span id="outroHandle">@velocityspanish</span></div>
+  </div>
+
+  <canvas id="fx" width="1080" height="1920"></canvas>
+</div>
+<script src="worlds.js"></script>
+<script src="characters.js"></script>
+<script>window.__TIMELINE__ = {"brand": "VELOCITY ARABIC", "brand_top": "VELOCITY", "brand_bottom": "ARABIC", "handle": "@velocityarabic", "language": {"name": "Arabic", "native": "العربية", "native_label": "العربية", "translit_label": "SAY IT LIKE", "rtl": true, "char_tiles": false, "flag": "sa"}, "category": {"english": "Restaurant", "native": "مطعم", "icon": "fork", "accent": "#FF7A00"}, "theme_id": "duo", "theme": {"name": "Duo Green", "bg": "#58CC02", "bg2": "#8FE63D", "card": "#FFFDF6", "ink": "#263A0A", "colors": ["#FFC800", "#1CB0F6", "#FF4B4B", "#CE82FF", "#FF9600"], "worlds": ["#58CC02", "#8FE63D", "#1CB0F6", "#FFC800", "#FF8FA3"]}, "recipe": {"id": "grove-3", "theme": "duo", "phrases": 3, "pace": "standard", "music": "bright", "hook": "question", "style": "grove", "intro": 1.3, "outro": 3.6, "guess": 1.6, "native_rate": "-22%", "set": "islands", "cast": {"hero": "fox"}}, "style": "grove", "set": "islands", "cast": {"hero": "fox"}, "hook": "CAN YOU SAY IT?", "music": "bright", "streak": 7, "xp": 30, "intro": {"start": 0.0, "end": 1.3}, "phrases": [{"index": 0, "english": "Is this seat taken?", "native": "هل هذا المقعد مشغول؟", "transliteration": "Hal hatha al-maq'ad mashghul?", "start": 1.3, "end": 14.034, "en_start": 1.68, "en_end": 3.552, "guess_start": 3.672, "nat_reveal": 5.572, "vi_start": 5.772, "vi_end": 9.228, "vi_repeat_start": 9.878, "vi_repeat_end": 13.334, "en_words": [{"t0": 1.78, "t1": 2.001}, {"t0": 2.015, "t1": 2.236}, {"t0": 2.251, "t1": 2.471}, {"t0": 2.486, "t1": 2.927}], "vi_words": [{"t0": 5.886, "t1": 6.158, "text": "هل"}, {"t0": 6.175, "t1": 6.463, "text": "هذا"}, {"t0": 6.479, "t1": 7.232, "text": "المقعد"}, {"t0": 7.248, "t1": 8.114, "text": "مشغول؟"}], "vi_words_repeat": [{"t0": 9.992, "t1": 10.264, "text": "هل"}, {"t0": 10.281, "t1": 10.569, "text": "هذا"}, {"t0": 10.585, "t1": 11.338, "text": "المقعد"}, {"t0": 11.354, "t1": 12.22, "text": "مشغول؟"}]}, {"index": 1, "english": "We’d like a table for two.", "native": "نريد طاولة لشخصين.", "transliteration": "Nurid tawilah lishakhsayn.", "start": 14.034, "end": 27.608, "en_start": 14.414, "en_end": 16.502, "guess_start": 16.622, "nat_reveal": 18.522, "vi_start": 18.722, "vi_end": 22.49, "vi_repeat_start": 23.14, "vi_repeat_end": 26.908, "en_words": [{"t0": 14.514, "t1": 14.808}, {"t0": 14.823, "t1": 14.999}, {"t0": 15.014, "t1": 15.073}, {"t0": 15.088, "t1": 15.485}, {"t0": 15.499, "t1": 15.632}, {"t0": 15.646, "t1": 16.043}], "vi_words": [{"t0": 18.836, "t1": 19.509, "text": "نريد"}, {"t0": 19.525, "t1": 20.31, "text": "طاولة"}, {"t0": 20.327, "t1": 21.368, "text": "لشخصين."}], "vi_words_repeat": [{"t0": 23.254, "t1": 23.927, "text": "نريد"}, {"t0": 23.943, "t1": 24.728, "text": "طاولة"}, {"t0": 24.745, "t1": 25.786, "text": "لشخصين."}]}, {"index": 2, "english": "Can I see the menu, please?", "native": "هل يمكنني رؤية القائمة، من فضلك؟", "transliteration": "Hal yumkinuni ru'yat al-qa'imah, min fadlik?", "start": 27.608, "end": 44.398, "en_start": 27.988, "en_end": 30.268, "guess_start": 30.388, "nat_reveal": 32.288, "vi_start": 32.488, "vi_end": 37.768, "vi_repeat_start": 38.418, "vi_repeat_end": 43.698, "en_words": [{"t0": 28.088, "t1": 28.309}, {"t0": 28.323, "t1": 28.441}, {"t0": 28.456, "t1": 28.632}, {"t0": 28.647, "t1": 28.75}, {"t0": 28.764, "t1": 29.176}, {"t0": 29.206, "t1": 29.809}], "vi_words": [{"t0": 32.602, "t1": 32.907, "text": "هل"}, {"t0": 32.923, "t1": 33.708, "text": "يمكنني"}, {"t0": 33.724, "t1": 34.237, "text": "رؤية"}, {"t0": 34.253, "t1": 35.182, "text": "القائمة،"}, {"t0": 35.487, "t1": 35.775, "text": "من"}, {"t0": 35.791, "t1": 36.641, "text": "فضلك؟"}], "vi_words_repeat": [{"t0": 38.532, "t1": 38.837, "text": "هل"}, {"t0": 38.853, "t1": 39.638, "text": "يمكنني"}, {"t0": 39.654, "t1": 40.167, "text": "رؤية"}, {"t0": 40.183, "t1": 41.112, "text": "القائمة،"}, {"t0": 41.417, "t1": 41.705, "text": "من"}, {"t0": 41.721, "t1": 42.571, "text": "فضلك؟"}]}], "outro": {"start": 44.398, "end": 47.998}, "duration": 47.998, "fps": 30, "thumb_t": 6.422, "sfx": [{"t": 0.2, "kind": "pop", "gain": 0.32}, {"t": 1.05, "kind": "chime", "gain": 0.24}, {"t": 3.822, "kind": "pop", "gain": 0.14}, {"t": 4.255, "kind": "pop", "gain": 0.14}, {"t": 4.689, "kind": "pop", "gain": 0.14}, {"t": 5.572, "kind": "pop", "gain": 0.38}, {"t": 9.878, "kind": "pop", "gain": 0.22}, {"t": 13.354, "kind": "ding", "gain": 0.18}, {"t": 16.772, "kind": "pop", "gain": 0.14}, {"t": 17.205, "kind": "pop", "gain": 0.14}, {"t": 17.639, "kind": "pop", "gain": 0.14}, {"t": 18.522, "kind": "pop", "gain": 0.38}, {"t": 23.14, "kind": "pop", "gain": 0.22}, {"t": 26.928, "kind": "ding", "gain": 0.18}, {"t": 30.538, "kind": "pop", "gain": 0.14}, {"t": 30.971, "kind": "pop", "gain": 0.14}, {"t": 31.405, "kind": "pop", "gain": 0.14}, {"t": 32.288, "kind": "pop", "gain": 0.38}, {"t": 38.418, "kind": "pop", "gain": 0.22}, {"t": 43.718, "kind": "ding", "gain": 0.18}, {"t": 44.598, "kind": "success", "gain": 0.35}, {"t": 45.948, "kind": "sparkle", "gain": 0.22}], "fx": [{"t": 1.2, "x": 540, "y": 900, "count": 30, "power": 0.85}, {"t": 1.72, "x": 900, "y": 300, "count": 12, "power": 0.55}, {"t": 5.602, "x": 540, "y": 900, "count": 34, "power": 0.95}, {"t": 13.374, "x": 540, "y": 1180, "count": 18, "power": 0.7}, {"t": 14.454, "x": 900, "y": 300, "count": 12, "power": 0.55}, {"t": 18.552, "x": 540, "y": 900, "count": 34, "power": 0.95}, {"t": 26.948, "x": 540, "y": 1180, "count": 18, "power": 0.7}, {"t": 28.028, "x": 900, "y": 300, "count": 12, "power": 0.55}, {"t": 32.318, "x": 540, "y": 900, "count": 34, "power": 0.95}, {"t": 43.738, "x": 540, "y": 1180, "count": 18, "power": 0.7}, {"t": 44.748, "x": 540, "y": 760, "count": 28, "power": 0.85}, {"t": 46.048, "x": 540, "y": 1040, "count": 22, "power": 0.8}], "estimate": 47.998}; window.__AUDIO_SRC__ = "../../../../../../../../../AppData/Local/Temp/claude/s/660920987794/scratchpad/tests/vel-ar/lessons/Restaurant_20261219_095519/mix.wav";</script>
+<script src="scene.js"></script>
+</body>
+</html>
