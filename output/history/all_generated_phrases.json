@@ -3345,7 +3345,28 @@
       "transliteration": "Kun sa'eedan, hadha jayyid lak.",
       "category": "Positive Life",
       "generated_at": "2026-12-19T18:43:06.250209"
+    },
+    {
+      "english": "Happiness is a choice, choose it.",
+      "arabic": "السعادة اختيار، فاخترها.",
+      "transliteration": "al-sa'ada ikhtiyar, fakhtaruha",
+      "category": "Family",
+      "generated_at": "2026-12-19T23:28:48.321089"
+    },
+    {
+      "english": "What time is it please.",
+      "arabic": "كم الساعة من فضلك.",
+      "transliteration": "kam al-sa'a min fadlik",
+      "category": "Family",
+      "generated_at": "2026-12-19T23:28:48.321106"
+    },
+    {
+      "english": "Where is the train station.",
+      "arabic": "أين محطة القطار.",
+      "transliteration": "ayna mahattat al-qitar",
+      "category": "Family",
+      "generated_at": "2026-12-19T23:28:48.321108"
     }
   ],
-  "last_updated": "2026-12-19T18:43:06.250211"
+  "last_updated": "2026-12-19T23:28:48.321110"
 }
