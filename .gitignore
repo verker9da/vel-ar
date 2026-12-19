@@ -4,3 +4,5 @@ output/*.mp4
 output/**/*.mp4
 .env
 scene_storybook/preview.html
+
+scene_grove/preview.html
