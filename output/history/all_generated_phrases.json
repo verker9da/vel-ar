@@ -3324,7 +3324,28 @@
       "transliteration": "Qalbi yanbudu laka wahdak.",
       "category": "Love",
       "generated_at": "2026-12-19T14:26:44.992717"
+    },
+    {
+      "english": "Life is beautiful, enjoy it.",
+      "arabic": "الحياة جميلة, استمتع بها.",
+      "transliteration": "Al-hayat jamila, istamti' biha.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-19T18:43:06.250181"
+    },
+    {
+      "english": "Every day is a new chance.",
+      "arabic": "كل يوم فرصة جديدة.",
+      "transliteration": "Kull yawm fursah jadidah.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-19T18:43:06.250207"
+    },
+    {
+      "english": "Be happy, it's good for you.",
+      "arabic": "كن سعيداً, هذا جيد لك.",
+      "transliteration": "Kun sa'eedan, hadha jayyid lak.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-19T18:43:06.250209"
     }
   ],
-  "last_updated": "2026-12-19T14:26:44.992719"
+  "last_updated": "2026-12-19T18:43:06.250211"
 }
