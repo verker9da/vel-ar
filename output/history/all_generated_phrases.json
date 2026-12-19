@@ -3303,7 +3303,28 @@
       "transliteration": "Hal hatha al-maq'ad mashghul?",
       "category": "Restaurant",
       "generated_at": "2026-12-18T23:52:53.470175"
+    },
+    {
+      "english": "I miss you so much.",
+      "arabic": "أشتاق إليك كثيراً.",
+      "transliteration": "Ashtaqu ilayka katheeran.",
+      "category": "Love",
+      "generated_at": "2026-12-19T14:26:44.992703"
+    },
+    {
+      "english": "I love you more each day.",
+      "arabic": "أحبك أكثر كل يوم.",
+      "transliteration": "Uhibbuka akthar kulla yawm.",
+      "category": "Love",
+      "generated_at": "2026-12-19T14:26:44.992715"
+    },
+    {
+      "english": "My heart beats only for you.",
+      "arabic": "قلبي ينبض لك وحدك.",
+      "transliteration": "Qalbi yanbudu laka wahdak.",
+      "category": "Love",
+      "generated_at": "2026-12-19T14:26:44.992717"
     }
   ],
-  "last_updated": "2026-12-18T23:52:53.470177"
+  "last_updated": "2026-12-19T14:26:44.992719"
 }
