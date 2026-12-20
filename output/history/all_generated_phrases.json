@@ -3366,7 +3366,28 @@
       "transliteration": "ayna mahattat al-qitar",
       "category": "Family",
       "generated_at": "2026-12-19T23:28:48.321108"
+    },
+    {
+      "english": "How much does this cost.",
+      "arabic": "كم يكلف هذا.",
+      "transliteration": "kam yukallifu hadha",
+      "category": "Travel",
+      "generated_at": "2026-12-20T14:43:12.986427"
+    },
+    {
+      "english": "Can you help me please.",
+      "arabic": "هل يمكنك مساعدتي من فضلك.",
+      "transliteration": "hal yumkinuka musa'adati min fadlik",
+      "category": "Travel",
+      "generated_at": "2026-12-20T14:43:12.986441"
+    },
+    {
+      "english": "I would like a coffee please.",
+      "arabic": "أود قهوة من فضلك.",
+      "transliteration": "awaddu qahwa min fadlik",
+      "category": "Travel",
+      "generated_at": "2026-12-20T14:43:12.986443"
     }
   ],
-  "last_updated": "2026-12-19T23:28:48.321110"
+  "last_updated": "2026-12-20T14:43:12.986445"
 }
