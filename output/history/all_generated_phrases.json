@@ -3387,7 +3387,28 @@
       "transliteration": "awaddu qahwa min fadlik",
       "category": "Travel",
       "generated_at": "2026-12-20T14:43:12.986443"
+    },
+    {
+      "english": "The food is delicious today.",
+      "arabic": "الطعام لذيذ اليوم.",
+      "transliteration": "al-ta'am ladhidh al-yawm",
+      "category": "Purpose",
+      "generated_at": "2026-12-20T18:45:40.251441"
+    },
+    {
+      "english": "Have a wonderful weekend.",
+      "arabic": "أتمنى لك عطلة أسبوع رائعة.",
+      "transliteration": "atamanna laka 'utlat usbu' ra'i'a",
+      "category": "Purpose",
+      "generated_at": "2026-12-20T18:45:40.251457"
+    },
+    {
+      "english": "Take care of yourself.",
+      "arabic": "اعتنِ بنفسك.",
+      "transliteration": "i'tani binafsik",
+      "category": "Purpose",
+      "generated_at": "2026-12-20T18:45:40.251459"
     }
   ],
-  "last_updated": "2026-12-20T14:43:12.986445"
+  "last_updated": "2026-12-20T18:45:40.251460"
 }
