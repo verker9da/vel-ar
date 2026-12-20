@@ -3408,7 +3408,28 @@
       "transliteration": "i'tani binafsik",
       "category": "Purpose",
       "generated_at": "2026-12-20T18:45:40.251459"
+    },
+    {
+      "english": "See you tomorrow my friend.",
+      "arabic": "أراك غداً يا صديقي.",
+      "transliteration": "araka ghadan ya sadiqi",
+      "category": "Compliments",
+      "generated_at": "2026-12-20T23:49:59.297089"
+    },
+    {
+      "english": "The weather is beautiful outside.",
+      "arabic": "الطقس جميل في الخارج.",
+      "transliteration": "al-taqs jamil fi al-kharij",
+      "category": "Compliments",
+      "generated_at": "2026-12-20T23:49:59.297109"
+    },
+    {
+      "english": "Learning a language opens new doors.",
+      "arabic": "تعلم اللغة يفتح أبواباً جديدة.",
+      "transliteration": "ta'allum al-lugha yaftah abwaban jadida",
+      "category": "Compliments",
+      "generated_at": "2026-12-20T23:49:59.297111"
     }
   ],
-  "last_updated": "2026-12-20T18:45:40.251460"
+  "last_updated": "2026-12-20T23:49:59.297113"
 }
