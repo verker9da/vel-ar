@@ -3450,7 +3450,28 @@
       "transliteration": "Ahtaj hadha al-taqreer 'ala wajh al-sur'ah.",
       "category": "Work",
       "generated_at": "2026-12-21T18:01:42.446779"
+    },
+    {
+      "english": "He's my cousin, like a brother.",
+      "arabic": "هو ابن عمي، مثل أخي.",
+      "transliteration": "Huwa ibnu 'ammi, mithlu akhi.",
+      "category": "Relationships",
+      "generated_at": "2026-12-21T22:12:42.953672"
+    },
+    {
+      "english": "She's my sister, my confidante.",
+      "arabic": "هي أختي، وسرّي.",
+      "transliteration": "Hiya ukhti, wa sirri.",
+      "category": "Relationships",
+      "generated_at": "2026-12-21T22:12:42.953686"
+    },
+    {
+      "english": "They are my grandparents, I miss them.",
+      "arabic": "هم أجدادي، أشتاق إليهم.",
+      "transliteration": "Hum ajdadi, ashtaq ilayhim.",
+      "category": "Relationships",
+      "generated_at": "2026-12-21T22:12:42.953688"
     }
   ],
-  "last_updated": "2026-12-21T18:01:42.446781"
+  "last_updated": "2026-12-21T22:12:42.953690"
 }
