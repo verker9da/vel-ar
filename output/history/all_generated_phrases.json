@@ -3429,7 +3429,28 @@
       "transliteration": "ta'allum al-lugha yaftah abwaban jadida",
       "category": "Compliments",
       "generated_at": "2026-12-20T23:49:59.297111"
+    },
+    {
+      "english": "Let's start the meeting now.",
+      "arabic": "لنبدأ الاجتماع الآن.",
+      "transliteration": "Linabda' al-ijtima' al'aan.",
+      "category": "Work",
+      "generated_at": "2026-12-21T18:01:42.446762"
+    },
+    {
+      "english": "Can you finish this by Friday?",
+      "arabic": "هل يمكنك إنهاء هذا بحلول يوم الجمعة؟",
+      "transliteration": "Hal yumkinuka inha' hadha bihulool yawm al-jum'ah?",
+      "category": "Work",
+      "generated_at": "2026-12-21T18:01:42.446777"
+    },
+    {
+      "english": "I need that report urgently.",
+      "arabic": "أحتاج هذا التقرير على وجه السرعة.",
+      "transliteration": "Ahtaj hadha al-taqreer 'ala wajh al-sur'ah.",
+      "category": "Work",
+      "generated_at": "2026-12-21T18:01:42.446779"
     }
   ],
-  "last_updated": "2026-12-20T23:49:59.297113"
+  "last_updated": "2026-12-21T18:01:42.446781"
 }
