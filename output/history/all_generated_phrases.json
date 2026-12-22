@@ -3492,7 +3492,28 @@
       "transliteration": "Al-mumārasah tasna' al-kamāl.",
       "category": "Perseverance",
       "generated_at": "2026-12-22T02:23:17.179242"
+    },
+    {
+      "english": "What page are we on?",
+      "arabic": "صفحة كم يا أستاذ؟",
+      "transliteration": "Safha kam ya ustath?",
+      "category": "School",
+      "generated_at": "2026-12-22T16:01:19.969748"
+    },
+    {
+      "english": "Can I go to the bathroom?",
+      "arabic": "أقدر أروح الحمام؟",
+      "transliteration": "Agdar arouh al-hammam?",
+      "category": "School",
+      "generated_at": "2026-12-22T16:01:19.969763"
+    },
+    {
+      "english": "I have a question.",
+      "arabic": "عندي سؤال واحد.",
+      "transliteration": "Indi su'aal wahed.",
+      "category": "School",
+      "generated_at": "2026-12-22T16:01:19.969764"
     }
   ],
-  "last_updated": "2026-12-22T02:23:17.179244"
+  "last_updated": "2026-12-22T16:01:19.969766"
 }
