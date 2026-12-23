@@ -3576,7 +3576,28 @@
       "transliteration": "Aghsilu wajhi wa yadayy.",
       "category": "Daily Routine",
       "generated_at": "2026-12-23T15:55:17.348464"
+    },
+    {
+      "english": "I feel really sad right now.",
+      "arabic": "أشعر بحزن شديد الآن.",
+      "transliteration": "Ash'ur bi-huzn shadīd al-ān.",
+      "category": "Emotions",
+      "generated_at": "2026-12-23T20:07:48.272060"
+    },
+    {
+      "english": "This makes me quite angry.",
+      "arabic": "هذا يزعجني كثيرًا.",
+      "transliteration": "Hādhā yuz'ijunī kathīran.",
+      "category": "Emotions",
+      "generated_at": "2026-12-23T20:07:48.272075"
+    },
+    {
+      "english": "I'm a little worried about it.",
+      "arabic": "أنا قلق قليلاً بشأن ذلك.",
+      "transliteration": "Anā qaliq qalīlan bi-sha'n dhālik.",
+      "category": "Emotions",
+      "generated_at": "2026-12-23T20:07:48.272076"
     }
   ],
-  "last_updated": "2026-12-23T15:55:17.348467"
+  "last_updated": "2026-12-23T20:07:48.272078"
 }
