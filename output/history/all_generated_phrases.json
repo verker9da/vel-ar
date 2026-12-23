@@ -3555,7 +3555,28 @@
       "transliteration": "La taqlaq, al-ta'allum yahtaj waqtan.",
       "category": "Growth",
       "generated_at": "2026-12-23T00:44:13.302675"
+    },
+    {
+      "english": "I get out of bed slowly.",
+      "arabic": "أنهض من السرير ببطء.",
+      "transliteration": "Anhad min as-sarir bi-but'.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-23T15:55:17.348451"
+    },
+    {
+      "english": "I go to the bathroom.",
+      "arabic": "أتجه إلى الحمام.",
+      "transliteration": "Attajihu ila al-hammam.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-23T15:55:17.348462"
+    },
+    {
+      "english": "I wash my face and hands.",
+      "arabic": "أغسل وجهي ويدي.",
+      "transliteration": "Aghsilu wajhi wa yadayy.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-23T15:55:17.348464"
     }
   ],
-  "last_updated": "2026-12-23T00:44:13.302676"
+  "last_updated": "2026-12-23T15:55:17.348467"
 }
