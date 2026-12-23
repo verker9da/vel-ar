@@ -3534,7 +3534,28 @@
       "transliteration": "Tajarra' 'ala ḥulm al-aḥlām al-kabira.",
       "category": "Creativity",
       "generated_at": "2026-12-22T20:31:37.570932"
+    },
+    {
+      "english": "You're making great progress, keep going!",
+      "arabic": "أنت تتقدم بشكل رائع، استمر!",
+      "transliteration": "Anta tataqaddam bishakl ra'i', astamirr!",
+      "category": "Growth",
+      "generated_at": "2026-12-23T00:44:13.302659"
+    },
+    {
+      "english": "Wow, your Arabic is much better now.",
+      "arabic": "ما شاء الله، لغتك العربية أفضل بكثير الآن.",
+      "transliteration": "Masha'Allah, lughatuka al-'arabiyyah afdal bikathir al'an.",
+      "category": "Growth",
+      "generated_at": "2026-12-23T00:44:13.302673"
+    },
+    {
+      "english": "Don't worry, it takes time to learn.",
+      "arabic": "لا تقلق، التعلم يحتاج وقتاً.",
+      "transliteration": "La taqlaq, al-ta'allum yahtaj waqtan.",
+      "category": "Growth",
+      "generated_at": "2026-12-23T00:44:13.302675"
     }
   ],
-  "last_updated": "2026-12-22T20:31:37.570934"
+  "last_updated": "2026-12-23T00:44:13.302676"
 }
