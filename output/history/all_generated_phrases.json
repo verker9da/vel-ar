@@ -3597,7 +3597,28 @@
       "transliteration": "Anā qaliq qalīlan bi-sha'n dhālik.",
       "category": "Emotions",
       "generated_at": "2026-12-23T20:07:48.272076"
+    },
+    {
+      "english": "This medicine is good.",
+      "arabic": "هذا الدواء مفيد.",
+      "transliteration": "Hadha ad dawa' mufeed.",
+      "category": "Health",
+      "generated_at": "2026-12-24T00:45:43.059758"
+    },
+    {
+      "english": "I'm feeling much better now.",
+      "arabic": "أشعر بتحسن كبير الآن.",
+      "transliteration": "Ash'ur bi tahassun kabeer al'aan.",
+      "category": "Health",
+      "generated_at": "2026-12-24T00:45:43.059773"
+    },
+    {
+      "english": "I have a slight fever.",
+      "arabic": "لدي حمى خفيفة.",
+      "transliteration": "Ladai humma khafeefah.",
+      "category": "Health",
+      "generated_at": "2026-12-24T00:45:43.059774"
     }
   ],
-  "last_updated": "2026-12-23T20:07:48.272078"
+  "last_updated": "2026-12-24T00:45:43.059776"
 }
