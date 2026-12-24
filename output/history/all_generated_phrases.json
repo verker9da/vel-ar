@@ -3618,7 +3618,28 @@
       "transliteration": "Ladai humma khafeefah.",
       "category": "Health",
       "generated_at": "2026-12-24T00:45:43.059774"
+    },
+    {
+      "english": "A small coffee, to go, please.",
+      "arabic": "قهوة صغيرة، للسفر، لو سمحت.",
+      "transliteration": "Qahwa sagheera, lil-safar, law samaht.",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-24T20:11:56.036173"
+    },
+    {
+      "english": "Could I get an iced americano?",
+      "arabic": "ممكن آخذ أمريكانو مثلج؟",
+      "transliteration": "Mumkin aakhudh americano muthallaj?",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-24T20:11:56.036185"
+    },
+    {
+      "english": "What's your special today?",
+      "arabic": "ما هو طبقكم المميز اليوم؟",
+      "transliteration": "Ma huwa tabaqukum al-mumayyiz al-yawm?",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-24T20:11:56.036186"
     }
   ],
-  "last_updated": "2026-12-24T00:45:43.059776"
+  "last_updated": "2026-12-24T20:11:56.036188"
 }
