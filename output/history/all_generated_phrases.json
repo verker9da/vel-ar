@@ -3639,7 +3639,28 @@
       "transliteration": "Ma huwa tabaqukum al-mumayyiz al-yawm?",
       "category": "Coffee Shop",
       "generated_at": "2026-12-24T20:11:56.036186"
+    },
+    {
+      "english": "Let's meet at 3 PM.",
+      "arabic": "فلنتقابل الساعة الثالثة بعد الظهر.",
+      "transliteration": "Falat'aqabalus-sa'atul-thalithata ba'dad-dhuhr.",
+      "category": "Time",
+      "generated_at": "2026-12-25T00:40:22.401435"
+    },
+    {
+      "english": "The meeting starts at 10 AM.",
+      "arabic": "يبدأ الاجتماع الساعة العاشرة صباحًا.",
+      "transliteration": "Yabda'ul-ijtima'us-sa'atal-'ashirata sabahan.",
+      "category": "Time",
+      "generated_at": "2026-12-25T00:40:22.401451"
+    },
+    {
+      "english": "It's nearly 7 o'clock.",
+      "arabic": "لقد اقتربت الساعة السابعة.",
+      "transliteration": "Laqad-iqtarabat-is-sa'atus-sabi'ah.",
+      "category": "Time",
+      "generated_at": "2026-12-25T00:40:22.401452"
     }
   ],
-  "last_updated": "2026-12-24T20:11:56.036188"
+  "last_updated": "2026-12-25T00:40:22.401454"
 }
