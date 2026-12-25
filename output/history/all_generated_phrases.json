@@ -3660,7 +3660,28 @@
       "transliteration": "Laqad-iqtarabat-is-sa'atus-sabi'ah.",
       "category": "Time",
       "generated_at": "2026-12-25T00:40:22.401452"
+    },
+    {
+      "english": "This makes me so happy.",
+      "arabic": "هذا يسعدني حقًا.",
+      "transliteration": "Hadha yus'iduni haqqan",
+      "category": "Happiness",
+      "generated_at": "2026-12-25T15:53:58.737955"
+    },
+    {
+      "english": "I'm feeling great today.",
+      "arabic": "أشعر بشعور رائع اليوم.",
+      "transliteration": "Ash'uru bish'uurin raa'i' al-yawm",
+      "category": "Happiness",
+      "generated_at": "2026-12-25T15:53:58.737966"
+    },
+    {
+      "english": "Everything is perfect now.",
+      "arabic": "كل شيء على ما يرام الآن.",
+      "transliteration": "Kullu shay'in 'ala ma yuram al-aan",
+      "category": "Happiness",
+      "generated_at": "2026-12-25T15:53:58.737968"
     }
   ],
-  "last_updated": "2026-12-25T00:40:22.401454"
+  "last_updated": "2026-12-25T15:53:58.737970"
 }
