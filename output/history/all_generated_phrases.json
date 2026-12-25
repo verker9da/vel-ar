@@ -3681,7 +3681,28 @@
       "transliteration": "Kullu shay'in 'ala ma yuram al-aan",
       "category": "Happiness",
       "generated_at": "2026-12-25T15:53:58.737968"
+    },
+    {
+      "english": "Excuse me, may I ask a question?",
+      "arabic": "عفواً، هل لي بسؤال؟",
+      "transliteration": "Afwan, hal li bi su'aal?",
+      "category": "Culture",
+      "generated_at": "2026-12-25T20:14:26.246249"
+    },
+    {
+      "english": "God willing, we will meet again.",
+      "arabic": "إن شاء الله نلتقي مجدداً.",
+      "transliteration": "In sha' Allah naltaqi mujaddadan.",
+      "category": "Culture",
+      "generated_at": "2026-12-25T20:14:26.246264"
+    },
+    {
+      "english": "How is your family?",
+      "arabic": "كيف حال أسرتك؟",
+      "transliteration": "Kayfa hal usratik?",
+      "category": "Culture",
+      "generated_at": "2026-12-25T20:14:26.246265"
     }
   ],
-  "last_updated": "2026-12-25T15:53:58.737970"
+  "last_updated": "2026-12-25T20:14:26.246267"
 }
