@@ -3723,7 +3723,28 @@
       "transliteration": "Anta daa'iman tusa'id.",
       "category": "Kindness",
       "generated_at": "2026-12-26T00:32:21.458186"
+    },
+    {
+      "english": "My grandmother tells the best stories.",
+      "arabic": "جدتي تحكي أروع القصص.",
+      "transliteration": "Jaddati tahki arwa' al-qisas.",
+      "category": "Family Terms",
+      "generated_at": "2026-12-26T15:01:46.945211"
+    },
+    {
+      "english": "My grandfather is so wise.",
+      "arabic": "جدي حكيم جداً.",
+      "transliteration": "Jaddi hakeem jiddan.",
+      "category": "Family Terms",
+      "generated_at": "2026-12-26T15:01:46.945222"
+    },
+    {
+      "english": "My sister, I love her dearly.",
+      "arabic": "أختي، أحبها كثيراً.",
+      "transliteration": "Ukhti, uhibbuha katheeran.",
+      "category": "Family Terms",
+      "generated_at": "2026-12-26T15:01:46.945224"
     }
   ],
-  "last_updated": "2026-12-26T00:32:21.458188"
+  "last_updated": "2026-12-26T15:01:46.945226"
 }
