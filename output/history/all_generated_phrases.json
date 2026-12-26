@@ -3702,7 +3702,28 @@
       "transliteration": "Kayfa hal usratik?",
       "category": "Culture",
       "generated_at": "2026-12-25T20:14:26.246265"
+    },
+    {
+      "english": "You're so caring.",
+      "arabic": "أنتَ حنونٌ جدًا.",
+      "transliteration": "Anta hanounun jiddan.",
+      "category": "Kindness",
+      "generated_at": "2026-12-26T00:32:21.458173"
+    },
+    {
+      "english": "That was a sweet gesture.",
+      "arabic": "هذه لفتةٌ كريمة.",
+      "transliteration": "Hadhihi laftatun kareemah.",
+      "category": "Kindness",
+      "generated_at": "2026-12-26T00:32:21.458184"
+    },
+    {
+      "english": "You always help out.",
+      "arabic": "أنتَ دائمًا تساعد.",
+      "transliteration": "Anta daa'iman tusa'id.",
+      "category": "Kindness",
+      "generated_at": "2026-12-26T00:32:21.458186"
     }
   ],
-  "last_updated": "2026-12-25T20:14:26.246267"
+  "last_updated": "2026-12-26T00:32:21.458188"
 }
