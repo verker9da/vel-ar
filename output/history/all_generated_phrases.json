@@ -3807,7 +3807,28 @@
       "transliteration": "Uḥrizu taqadduman, ash'uru bih.",
       "category": "Confidence",
       "generated_at": "2026-12-27T15:31:01.873335"
+    },
+    {
+      "english": "The sun is shining brightly today.",
+      "arabic": "الشمس مشرقة بقوة اليوم.",
+      "transliteration": "Ash-shamsu mushriqatun bi-quwwatin al-yawm.",
+      "category": "Nature",
+      "generated_at": "2026-12-27T19:03:10.393726"
+    },
+    {
+      "english": "Listen to the birds singing.",
+      "arabic": "اسمع تغريد العصافير.",
+      "transliteration": "Isma' taghreed al-'asafeer.",
+      "category": "Nature",
+      "generated_at": "2026-12-27T19:03:10.393738"
+    },
+    {
+      "english": "What a majestic mountain!",
+      "arabic": "يا له من جبل شامخ!",
+      "transliteration": "Ya lahu min jabal shamikh!",
+      "category": "Nature",
+      "generated_at": "2026-12-27T19:03:10.393740"
     }
   ],
-  "last_updated": "2026-12-27T15:31:01.873337"
+  "last_updated": "2026-12-27T19:03:10.393741"
 }
