@@ -3765,7 +3765,28 @@
       "transliteration": "Juhduka muqaddar.",
       "category": "Inspiration",
       "generated_at": "2026-12-26T19:02:47.982074"
+    },
+    {
+      "english": "You're a great person.",
+      "arabic": "أنت شخص رائع.",
+      "transliteration": "Anta shakhsun raa'i'.",
+      "category": "Friendship",
+      "generated_at": "2026-12-26T23:59:43.164626"
+    },
+    {
+      "english": "I value our friendship.",
+      "arabic": "أقدر صداقتنا.",
+      "transliteration": "Uqaddiru sadaaqatana.",
+      "category": "Friendship",
+      "generated_at": "2026-12-26T23:59:43.164645"
+    },
+    {
+      "english": "It's good to connect.",
+      "arabic": "من الجيد التواصل.",
+      "transliteration": "Min al-jayyidi at-tawaasul.",
+      "category": "Friendship",
+      "generated_at": "2026-12-26T23:59:43.164647"
     }
   ],
-  "last_updated": "2026-12-26T19:02:47.982077"
+  "last_updated": "2026-12-26T23:59:43.164650"
 }
