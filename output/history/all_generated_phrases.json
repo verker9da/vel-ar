@@ -3828,7 +3828,28 @@
       "transliteration": "Ya lahu min jabal shamikh!",
       "category": "Nature",
       "generated_at": "2026-12-27T19:03:10.393740"
+    },
+    {
+      "english": "I am so happy today.",
+      "arabic": "أنا سعيد جدًا اليوم.",
+      "transliteration": "Ana sa'eed jiddan al-yawm.",
+      "category": "Feelings",
+      "generated_at": "2026-12-28T00:13:31.731790"
+    },
+    {
+      "english": "He seems a little sad.",
+      "arabic": "يبدو حزينًا بعض الشيء.",
+      "transliteration": "Yabdoo hazinan ba'd al-shay'.",
+      "category": "Feelings",
+      "generated_at": "2026-12-28T00:13:31.731802"
+    },
+    {
+      "english": "Are you feeling tired?",
+      "arabic": "هل تشعر بالتعب؟",
+      "transliteration": "Hal tash'ur bil-ta'ab?",
+      "category": "Feelings",
+      "generated_at": "2026-12-28T00:13:31.731804"
     }
   ],
-  "last_updated": "2026-12-27T19:03:10.393741"
+  "last_updated": "2026-12-28T00:13:31.731807"
 }
