@@ -3912,7 +3912,28 @@
       "transliteration": "Atamanna an takoona 'utlatuka hadi'ah.",
       "category": "Holidays",
       "generated_at": "2026-12-29T03:12:47.024181"
+    },
+    {
+      "english": "You've really mastered this!",
+      "arabic": "لقد أتقنت هذا حقًا!",
+      "transliteration": "Laqad atqanta hatha haqqan!",
+      "category": "Success",
+      "generated_at": "2026-12-29T16:41:25.899294"
+    },
+    {
+      "english": "Your Arabic is improving daily.",
+      "arabic": "لغتك العربية تتحسن يومًا بعد يوم.",
+      "transliteration": "Lughatuka al-'arabiyyah tatassanan yawman ba'da yawm.",
+      "category": "Success",
+      "generated_at": "2026-12-29T16:41:25.899309"
+    },
+    {
+      "english": "That was perfectly said!",
+      "arabic": "هذا كان قمة في الروعة!",
+      "transliteration": "Hatha kana qimmah fi al-raw'ah!",
+      "category": "Success",
+      "generated_at": "2026-12-29T16:41:25.899310"
     }
   ],
-  "last_updated": "2026-12-29T03:12:47.024183"
+  "last_updated": "2026-12-29T16:41:25.899312"
 }
