@@ -3870,7 +3870,28 @@
       "transliteration": "Hayati ajmal biwujoodik.",
       "category": "Love",
       "generated_at": "2026-12-28T19:18:17.126970"
+    },
+    {
+      "english": "It's very nice to meet you.",
+      "arabic": "تشرفت بلقائك كثيرًا.",
+      "transliteration": "Tasharraftu biliqā'ika kathīran.",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-28T23:56:28.319229"
+    },
+    {
+      "english": "Thank you so much for your help.",
+      "arabic": "شكرًا جزيلًا على مساعدتك.",
+      "transliteration": "Shukran jazīlan 'alā musā'adatika.",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-28T23:56:28.319240"
+    },
+    {
+      "english": "I don't understand, can you repeat?",
+      "arabic": "لم أفهم، هل يمكنك التكرار؟",
+      "transliteration": "Lam afham, hal yumkinuka al-tikrār?",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-28T23:56:28.319242"
     }
   ],
-  "last_updated": "2026-12-28T19:18:17.126971"
+  "last_updated": "2026-12-28T23:56:28.319244"
 }
