@@ -3891,7 +3891,28 @@
       "transliteration": "Lam afham, hal yumkinuka al-tikrār?",
       "category": "Common Expressions",
       "generated_at": "2026-12-28T23:56:28.319242"
+    },
+    {
+      "english": "Happy holidays, my friend!",
+      "arabic": "إجازة سعيدة يا صديقي!",
+      "transliteration": "Ijazah sa'eedah ya sadeeqi!",
+      "category": "Holidays",
+      "generated_at": "2026-12-29T03:12:47.024163"
+    },
+    {
+      "english": "Wishing you joy this season.",
+      "arabic": "أتمنى لك السعادة في هذا الموسم.",
+      "transliteration": "Atamanna laka al-sa'adah fi hatha al-mawsim.",
+      "category": "Holidays",
+      "generated_at": "2026-12-29T03:12:47.024178"
+    },
+    {
+      "english": "May your holidays be peaceful.",
+      "arabic": "أتمنى أن تكون عطلتك هادئة.",
+      "transliteration": "Atamanna an takoona 'utlatuka hadi'ah.",
+      "category": "Holidays",
+      "generated_at": "2026-12-29T03:12:47.024181"
     }
   ],
-  "last_updated": "2026-12-28T23:56:28.319244"
+  "last_updated": "2026-12-29T03:12:47.024183"
 }
