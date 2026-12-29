@@ -3933,7 +3933,28 @@
       "transliteration": "Hatha kana qimmah fi al-raw'ah!",
       "category": "Success",
       "generated_at": "2026-12-29T16:41:25.899310"
+    },
+    {
+      "english": "We are ready to order now.",
+      "arabic": "نحن جاهزون للطلب الآن.",
+      "transliteration": "Naḥnu jāhizūn lil-ṭalab al-ān.",
+      "category": "Restaurant",
+      "generated_at": "2026-12-29T21:28:07.072076"
+    },
+    {
+      "english": "What do you recommend today?",
+      "arabic": "ماذا تنصح اليوم؟",
+      "transliteration": "Mādhā tanṣaḥu al-yawm?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-29T21:28:07.072091"
+    },
+    {
+      "english": "This dish is delicious, thank you.",
+      "arabic": "هذا الطبق لذيذ، شكراً لكم.",
+      "transliteration": "Hādhā al-ṭabaq ladhīdh, shukran lakum.",
+      "category": "Restaurant",
+      "generated_at": "2026-12-29T21:28:07.072092"
     }
   ],
-  "last_updated": "2026-12-29T16:41:25.899312"
+  "last_updated": "2026-12-29T21:28:07.072093"
 }
