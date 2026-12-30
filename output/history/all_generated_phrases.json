@@ -3975,7 +3975,28 @@
       "transliteration": "Sāmihni min fadlik.",
       "category": "Apologizing",
       "generated_at": "2026-12-30T01:33:27.634561"
+    },
+    {
+      "english": "What's new with you?",
+      "arabic": "ما أخبارك؟",
+      "transliteration": "Ma akhbaruk?",
+      "category": "Small Talk",
+      "generated_at": "2026-12-30T16:21:44.538438"
+    },
+    {
+      "english": "Hope you're having a good week.",
+      "arabic": "أتمنى أن يكون أسبوعك جيدًا.",
+      "transliteration": "Atamanna an yakuna usbu'uka jayidan.",
+      "category": "Small Talk",
+      "generated_at": "2026-12-30T16:21:44.538453"
+    },
+    {
+      "english": "How's everything going?",
+      "arabic": "كيف تسير الأمور؟",
+      "transliteration": "Kayfa taseer al-umoor?",
+      "category": "Small Talk",
+      "generated_at": "2026-12-30T16:21:44.538455"
     }
   ],
-  "last_updated": "2026-12-30T01:33:27.634563"
+  "last_updated": "2026-12-30T16:21:44.538457"
 }
