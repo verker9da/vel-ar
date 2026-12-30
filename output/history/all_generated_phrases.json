@@ -3996,7 +3996,28 @@
       "transliteration": "Kayfa taseer al-umoor?",
       "category": "Small Talk",
       "generated_at": "2026-12-30T16:21:44.538455"
+    },
+    {
+      "english": "Don't lose hope, friend.",
+      "arabic": "لا تفقد الأمل يا صديقي.",
+      "transliteration": "La tafqid al-amal ya sadeeqi.",
+      "category": "Hope",
+      "generated_at": "2026-12-30T20:52:02.524427"
+    },
+    {
+      "english": "There's light at the end.",
+      "arabic": "هناك نور في النهاية.",
+      "transliteration": "Hunaka noor fil nihaya.",
+      "category": "Hope",
+      "generated_at": "2026-12-30T20:52:02.524463"
+    },
+    {
+      "english": "Hang in there, it's almost over.",
+      "arabic": "اصبر قليلاً، لقد أوشك الأمر على الانتهاء.",
+      "transliteration": "Isbir qaleelan, laqad awshaka al-amru 'ala al-intiha'.",
+      "category": "Hope",
+      "generated_at": "2026-12-30T20:52:02.524465"
     }
   ],
-  "last_updated": "2026-12-30T16:21:44.538457"
+  "last_updated": "2026-12-30T20:52:02.524466"
 }
