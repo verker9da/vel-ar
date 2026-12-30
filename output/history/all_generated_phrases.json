@@ -3954,7 +3954,28 @@
       "transliteration": "Hādhā al-ṭabaq ladhīdh, shukran lakum.",
       "category": "Restaurant",
       "generated_at": "2026-12-29T21:28:07.072092"
+    },
+    {
+      "english": "Sorry, I didn't mean to.",
+      "arabic": "آسف، لم أقصد ذلك.",
+      "transliteration": "Aasif, lam aqsid dhalik.",
+      "category": "Apologizing",
+      "generated_at": "2026-12-30T01:33:27.634546"
+    },
+    {
+      "english": "My apologies for being late.",
+      "arabic": "اعتذاري لتأخري.",
+      "transliteration": "I'tidhari li-ta'akhuri.",
+      "category": "Apologizing",
+      "generated_at": "2026-12-30T01:33:27.634560"
+    },
+    {
+      "english": "Please forgive me.",
+      "arabic": "سامحني من فضلك.",
+      "transliteration": "Sāmihni min fadlik.",
+      "category": "Apologizing",
+      "generated_at": "2026-12-30T01:33:27.634561"
     }
   ],
-  "last_updated": "2026-12-29T21:28:07.072093"
+  "last_updated": "2026-12-30T01:33:27.634563"
 }
