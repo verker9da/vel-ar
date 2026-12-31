@@ -4038,7 +4038,28 @@
       "transliteration": "Ufaddilu al-darajah al-aftah min al-lawn al-banafsaji.",
       "category": "Colors",
       "generated_at": "2026-12-31T01:18:42.002948"
+    },
+    {
+      "english": "Marhaba! It's great to see you.",
+      "arabic": "مرحباً! سعيدٌ بلقائك.",
+      "transliteration": "Marhaba! Sa'eedun biliqaa'ik.",
+      "category": "Introductions",
+      "generated_at": "2026-12-31T16:36:46.169803"
+    },
+    {
+      "english": "Ahlan wa sahlan! Come on in.",
+      "arabic": "أهلاً وسهلاً! تفضل بالدخول.",
+      "transliteration": "Ahlan wa sahlan! Tafaddal bid-dukhool.",
+      "category": "Introductions",
+      "generated_at": "2026-12-31T16:36:46.169815"
+    },
+    {
+      "english": "Peace be upon you. How are you?",
+      "arabic": "السلام عليكم. كيف حالك؟",
+      "transliteration": "As-salamu alaykum. Kayfa haluk?",
+      "category": "Introductions",
+      "generated_at": "2026-12-31T16:36:46.169817"
     }
   ],
-  "last_updated": "2026-12-31T01:18:42.002950"
+  "last_updated": "2026-12-31T16:36:46.169819"
 }
