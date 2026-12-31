@@ -4059,7 +4059,28 @@
       "transliteration": "As-salamu alaykum. Kayfa haluk?",
       "category": "Introductions",
       "generated_at": "2026-12-31T16:36:46.169817"
+    },
+    {
+      "english": "Could I have a small bread?",
+      "arabic": "ممكن رغيف صغير؟",
+      "transliteration": "Mumkin ragheef sagheer?",
+      "category": "Food",
+      "generated_at": "2026-12-31T21:46:12.989377"
+    },
+    {
+      "english": "This dessert is amazing!",
+      "arabic": "هذه الحلوى رائعة جداً!",
+      "transliteration": "Hadhihi al-halwa raa'i'ah jiddan!",
+      "category": "Food",
+      "generated_at": "2026-12-31T21:46:12.989385"
+    },
+    {
+      "english": "Just a little bit of sugar.",
+      "arabic": "قليل من السكر فقط.",
+      "transliteration": "Qaleel min as-sukkar faqat.",
+      "category": "Food",
+      "generated_at": "2026-12-31T21:46:12.989387"
     }
   ],
-  "last_updated": "2026-12-31T16:36:46.169819"
+  "last_updated": "2026-12-31T21:46:12.989389"
 }
