@@ -4122,7 +4122,28 @@
       "transliteration": "Kull juhd muhimm, la tatawaqqaf al-aan.",
       "category": "Perseverance",
       "generated_at": "2027-01-01T16:51:37.913866"
+    },
+    {
+      "english": "This is my husband, my rock.",
+      "arabic": "هذا زوجي، سندي.",
+      "transliteration": "Hatha zawji, sanadi.",
+      "category": "Relationships",
+      "generated_at": "2027-01-01T21:27:09.700498"
+    },
+    {
+      "english": "She's my wife, my everything.",
+      "arabic": "هذه زوجتي، كل حياتي.",
+      "transliteration": "Hadhihi zawjati, kullu hayati.",
+      "category": "Relationships",
+      "generated_at": "2027-01-01T21:27:09.700510"
+    },
+    {
+      "english": "He's my son, my pride.",
+      "arabic": "هذا ابني، فخري.",
+      "transliteration": "Hatha ibni, fakhri.",
+      "category": "Relationships",
+      "generated_at": "2027-01-01T21:27:09.700512"
     }
   ],
-  "last_updated": "2027-01-01T16:51:37.913867"
+  "last_updated": "2027-01-01T21:27:09.700514"
 }
