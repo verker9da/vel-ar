@@ -4080,7 +4080,28 @@
       "transliteration": "Qaleel min as-sukkar faqat.",
       "category": "Food",
       "generated_at": "2026-12-31T21:46:12.989387"
+    },
+    {
+      "english": "Where is the nearest ATM?",
+      "arabic": "أين أقرب ماكينة صراف آلي؟",
+      "transliteration": "Ayna aqrab makinet sarraf aali?",
+      "category": "Finance",
+      "generated_at": "2027-01-01T01:37:44.363670"
+    },
+    {
+      "english": "I'd like to open an account.",
+      "arabic": "أود فتح حساب بنكي.",
+      "transliteration": "Awaddu fatH Hesaab banki.",
+      "category": "Finance",
+      "generated_at": "2027-01-01T01:37:44.363683"
+    },
+    {
+      "english": "Can I get a receipt, please?",
+      "arabic": "هل يمكنني الحصول على إيصال؟",
+      "transliteration": "Hal yumkinuni al-HuSuul 'ala iSaal?",
+      "category": "Finance",
+      "generated_at": "2027-01-01T01:37:44.363685"
     }
   ],
-  "last_updated": "2026-12-31T21:46:12.989389"
+  "last_updated": "2027-01-01T01:37:44.363688"
 }
