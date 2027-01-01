@@ -4101,7 +4101,28 @@
       "transliteration": "Hal yumkinuni al-HuSuul 'ala iSaal?",
       "category": "Finance",
       "generated_at": "2027-01-01T01:37:44.363685"
+    },
+    {
+      "english": "Take it one step at a time.",
+      "arabic": "خذها خطوة بخطوة.",
+      "transliteration": "Khudh-ha khutwah bi-khutwah.",
+      "category": "Perseverance",
+      "generated_at": "2027-01-01T16:51:37.913851"
+    },
+    {
+      "english": "Keep pushing forward, you're getting closer.",
+      "arabic": "استمر في التقدم، أنت تقترب.",
+      "transliteration": "Istamirr fi al-taqaddum, anta taqtarib.",
+      "category": "Perseverance",
+      "generated_at": "2027-01-01T16:51:37.913864"
+    },
+    {
+      "english": "Every effort counts, don't stop now.",
+      "arabic": "كل جهد مهم، لا تتوقف الآن.",
+      "transliteration": "Kull juhd muhimm, la tatawaqqaf al-aan.",
+      "category": "Perseverance",
+      "generated_at": "2027-01-01T16:51:37.913866"
     }
   ],
-  "last_updated": "2027-01-01T01:37:44.363688"
+  "last_updated": "2027-01-01T16:51:37.913867"
 }
