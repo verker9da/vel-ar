@@ -4164,7 +4164,28 @@
       "transliteration": "Mā shāʾ Allāh, jumla mutqanah!",
       "category": "Compliments",
       "generated_at": "2027-01-02T01:36:14.343059"
+    },
+    {
+      "english": "Do you have ten dollars?",
+      "arabic": "هل لديك عشرة دولارات؟",
+      "transliteration": "Hal ladayka 'asharatu dolarat?",
+      "category": "Numbers",
+      "generated_at": "2027-01-02T15:37:31.983333"
+    },
+    {
+      "english": "I want five apples, please.",
+      "arabic": "أريد خمس تفاحات، من فضلك.",
+      "transliteration": "Ureed khamsa tuffahat, min fadlik.",
+      "category": "Numbers",
+      "generated_at": "2027-01-02T15:37:31.983346"
+    },
+    {
+      "english": "This costs twelve pounds.",
+      "arabic": "هذا يكلف اثني عشر جنيهاً.",
+      "transliteration": "Hatha yukallifu ithnay 'ashara junayhan.",
+      "category": "Numbers",
+      "generated_at": "2027-01-02T15:37:31.983347"
     }
   ],
-  "last_updated": "2027-01-02T01:36:14.343062"
+  "last_updated": "2027-01-02T15:37:31.983349"
 }
