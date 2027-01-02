@@ -4185,7 +4185,28 @@
       "transliteration": "Hatha yukallifu ithnay 'ashara junayhan.",
       "category": "Numbers",
       "generated_at": "2027-01-02T15:37:31.983347"
+    },
+    {
+      "english": "Take the first right, then go on.",
+      "arabic": "خذ اليمين الأولى، ثم واصل.",
+      "transliteration": "Khudh al-yameen al-oola, thumma wassel.",
+      "category": "Directions",
+      "generated_at": "2027-01-02T19:37:51.010037"
+    },
+    {
+      "english": "Go past the big mosque.",
+      "arabic": "اعبر المسجد الكبير.",
+      "transliteration": "A'bour al-masjid al-kabeer.",
+      "category": "Directions",
+      "generated_at": "2027-01-02T19:37:51.010052"
+    },
+    {
+      "english": "You'll see it, it's not far.",
+      "arabic": "ستراه، ليس بعيدًا.",
+      "transliteration": "Satarah, laysa ba'eedan.",
+      "category": "Directions",
+      "generated_at": "2027-01-02T19:37:51.010054"
     }
   ],
-  "last_updated": "2027-01-02T15:37:31.983349"
+  "last_updated": "2027-01-02T19:37:51.010055"
 }
