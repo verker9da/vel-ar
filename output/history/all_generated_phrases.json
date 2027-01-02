@@ -4143,7 +4143,28 @@
       "transliteration": "Hatha ibni, fakhri.",
       "category": "Relationships",
       "generated_at": "2027-01-01T21:27:09.700512"
+    },
+    {
+      "english": "Your Arabic is impressive, truly!",
+      "arabic": "لغتك العربية رائعة حقًا!",
+      "transliteration": "Lughatuk al-ʿarabīyah rāʾiʿah ḥaqqan!",
+      "category": "Compliments",
+      "generated_at": "2027-01-02T01:36:14.343043"
+    },
+    {
+      "english": "You're picking this up so fast.",
+      "arabic": "أنت تتقن هذا بسرعة كبيرة.",
+      "transliteration": "Anta tutqin hādhā bisurʿah kabīrah.",
+      "category": "Compliments",
+      "generated_at": "2027-01-02T01:36:14.343058"
+    },
+    {
+      "english": "Wow, that's a perfect sentence!",
+      "arabic": "ما شاء الله، جملة متقنة!",
+      "transliteration": "Mā shāʾ Allāh, jumla mutqanah!",
+      "category": "Compliments",
+      "generated_at": "2027-01-02T01:36:14.343059"
     }
   ],
-  "last_updated": "2027-01-01T21:27:09.700514"
+  "last_updated": "2027-01-02T01:36:14.343062"
 }
